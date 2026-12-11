@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Large raw BirdNET CSV exports (compressed .csv.gz versions are tracked)
+datanew/foresttype_*/*.csv
+

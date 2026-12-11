@@ -1,0 +1,4 @@
+forest_a,forest_b,shared_species,only_in_a,only_in_b,jaccard_index
+foresttype_1,foresttype_2,308,22,84,0.744
+foresttype_1,foresttype_3,330,0,188,0.6371
+foresttype_2,foresttype_3,392,0,126,0.7568

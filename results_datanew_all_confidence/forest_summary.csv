@@ -1,0 +1,4 @@
+forest_type,unique_species,detections,exclusive_species,shared_with_other_forests,mean_confidence
+foresttype_1,330,435334,0,330,0.1249
+foresttype_2,392,566066,0,392,0.1262
+foresttype_3,518,2132448,104,414,0.0205

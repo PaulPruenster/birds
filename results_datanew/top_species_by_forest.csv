@@ -1,0 +1,31 @@
+forest_type,rank,scientific_name,common_name,detections
+foresttype_1,1,Ramphastos ambiguus,Yellow-throated Toucan,1153
+foresttype_1,2,Poliocrania exsul,Chestnut-backed Antbird,474
+foresttype_1,3,Myiarchus crinitus,Great Crested Flycatcher,304
+foresttype_1,4,Formicarius analis,Black-faced Antthrush,130
+foresttype_1,5,Automolus exsertus,Chiriqui Foliage-gleaner,120
+foresttype_1,6,Arremon aurantiirostris,Orange-billed Sparrow,117
+foresttype_1,7,Ciccaba nigrolineata,Black-and-white Owl,104
+foresttype_1,8,Henicorhina leucosticta,White-breasted Wood-Wren,70
+foresttype_1,9,Myiothlypis fulvicauda,Buff-rumped Warbler,66
+foresttype_1,10,Tunchiornis ochraceiceps,Tawny-crowned Greenlet,58
+foresttype_2,1,Ramphastos ambiguus,Yellow-throated Toucan,957
+foresttype_2,2,Formicarius analis,Black-faced Antthrush,352
+foresttype_2,3,Poliocrania exsul,Chestnut-backed Antbird,308
+foresttype_2,4,Micrastur semitorquatus,Collared Forest-Falcon,199
+foresttype_2,5,Tinamus major,Great Tinamou,189
+foresttype_2,6,Glyphorynchus spirurus,Wedge-billed Woodcreeper,142
+foresttype_2,7,Herpetotheres cachinnans,Laughing Falcon,125
+foresttype_2,8,Empidonax flaviventris,Yellow-bellied Flycatcher,102
+foresttype_2,9,Habia atrimaxillaris,Black-cheeked Ant-Tanager,96
+foresttype_2,10,Leptotila verreauxi,White-tipped Dove,92
+foresttype_3,1,Poliocrania exsul,Chestnut-backed Antbird,1042
+foresttype_3,2,Ramphastos ambiguus,Yellow-throated Toucan,943
+foresttype_3,3,Laterallus albigularis,White-throated Crake,662
+foresttype_3,4,Tunchiornis ochraceiceps,Tawny-crowned Greenlet,405
+foresttype_3,5,Crypturellus soui,Little Tinamou,300
+foresttype_3,6,Leptotila cassinii,Gray-chested Dove,264
+foresttype_3,7,Attila spadiceus,Bright-rumped Attila,226
+foresttype_3,8,Arremon aurantiirostris,Orange-billed Sparrow,211
+foresttype_3,9,Aramides cajaneus,Gray-cowled Wood-Rail,177
+foresttype_3,10,Myiothlypis fulvicauda,Buff-rumped Warbler,164
