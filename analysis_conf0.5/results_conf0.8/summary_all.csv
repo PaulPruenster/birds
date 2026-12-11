@@ -1,0 +1,17 @@
+category,metric,count
+unique_species,forest_type_i,126
+unique_species,forest_type_ii,151
+unique_species,forest_type_iii,193
+exclusive_species,forest_type_i,18
+exclusive_species,forest_type_ii,17
+exclusive_species,forest_type_iii,65
+common_species,common_to_all_forests,84
+common_species,common_in_forest_type_i_and_forest_type_ii,99
+common_species,common_in_forest_type_i_and_forest_type_iii,93
+common_species,common_in_forest_type_ii_and_forest_type_iii,119
+common_species,species_in_at_least_two_forests,143
+total_unique_species,all_forests,243
+detections,forest_type_i,60492
+detections,forest_type_ii,53827
+detections,forest_type_iii,78592
+detections,total,192911
