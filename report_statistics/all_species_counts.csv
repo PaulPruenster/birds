@@ -1,0 +1,242 @@
+rank,scientific_name,common_name,detections,stations_present,detections_forest_type_i,detections_forest_type_ii,detections_forest_type_iii
+1,Poliocrania exsul,Chestnut-backed Antbird,49874,13,20171,22643,7060
+2,Ramphastos ambiguus,Yellow-throated Toucan,29446,13,15156,8712,5578
+3,Synallaxis albescens,Pale-breasted Spinetail,21650,2,0,0,21650
+4,Formicarius analis,Black-faced Antthrush,6805,13,3720,2976,109
+5,Attila spadiceus,Bright-rumped Attila,6406,13,2632,1279,2495
+6,Crypturellus soui,Little Tinamou,4482,10,259,433,3790
+7,Columbina talpacoti,Ruddy Ground Dove,4168,2,0,0,4168
+8,Thamnophilus bridgesi,Black-hooded Antshrike,3676,13,740,2435,501
+9,Arremon aurantiirostris,Orange-billed Sparrow,3640,12,2190,1139,311
+10,Taraba major,Great Antshrike,3454,7,2,24,3428
+11,Patagioenas nigrirostris,Short-billed Pigeon,3419,13,1107,587,1725
+12,Leptotila verreauxi,White-tipped Dove,3362,7,7,174,3181
+13,Amazona farinosa,Mealy Amazon,3330,11,3184,97,49
+14,Pitangus sulphuratus,Great Kiskadee,3103,7,32,23,3048
+15,Ramphocelus passerinii,Scarlet-rumped Tanager,3061,4,0,64,2997
+16,Myiarchus crinitus,Great Crested Flycatcher,2735,9,1936,640,159
+17,Cercomacroides tyrannina,Dusky Antbird,2469,7,4,405,2060
+18,Micrastur semitorquatus,Collared Forest Falcon,2097,11,442,1228,427
+19,Cantorchilus semibadius,Riverside Wren,1987,13,444,1324,219
+20,Tinamus major,Great Tinamou,1816,8,894,858,64
+21,Aramides cajaneus,Grey-cowled Wood Rail,1712,9,1,184,1527
+22,Momotus lessonii,Lesson's Motmot,1704,11,355,1208,141
+23,Empidonax flaviventris,Yellow-bellied Flycatcher,1544,12,735,553,256
+24,Microrhopias quixensis,Dot-winged Antwren,1544,10,292,1112,140
+25,Laterallus albigularis,White-throated Crake,1434,3,0,0,1434
+26,Tunchiornis ochraceiceps,Ochre-crowned Greenlet,1270,8,1104,164,2
+27,Herpetotheres cachinnans,Laughing Falcon,1257,10,225,333,699
+28,Claravis pretiosa,Blue Ground Dove,1059,8,0,20,1039
+29,Volatinia jacarina,Blue-black Grassquit,1010,2,0,0,1010
+30,Piranga rubra,Summer Tanager,938,10,128,254,556
+31,Cacicus uropygialis,Scarlet-rumped Cacique,788,13,284,422,82
+32,Todirostrum cinereum,Common Tody-Flycatcher,784,4,0,68,716
+33,Rupornis magnirostris,Roadside Hawk,714,9,91,28,595
+34,Tyrannus melancholicus,Tropical Kingbird,667,3,0,9,658
+35,Trogon massena,Slaty-tailed Trogon,648,10,287,286,75
+36,Pheugopedius fasciatoventris,Black-bellied Wren,607,7,0,492,115
+37,Penelope purpurascens,Crested Guan,584,11,436,98,50
+38,Pulsatrix perspicillata,Spectacled Owl,577,12,164,220,193
+39,Arremonops conirostris,Black-striped Sparrow,558,2,0,0,558
+40,Brotogeris jugularis,Orange-chinned Parakeet,543,5,0,50,493
+41,Megarynchus pitangua,Boat-billed Flycatcher,514,11,210,48,256
+42,Cyanoloxia cyanoides,Blue-black Grosbeak,477,13,286,130,61
+43,Saltator maximus,Buff-throated Saltator,473,6,0,93,380
+44,Myiarchus tuberculifer,Dusky-capped Flycatcher,457,11,244,161,52
+45,Glyphorynchus spirurus,Wedge-billed Woodcreeper,452,8,63,385,4
+46,Lepidothrix velutina,Velvety Manakin,451,6,366,83,2
+47,Nyctidromus albicollis,Pauraque,367,4,0,4,363
+48,Thraupis episcopus,Blue-grey Tanager,337,2,0,0,337
+49,Myiozetetes similis,Social Flycatcher,330,2,0,0,330
+50,Strix virgata,Mottled Owl,323,8,37,235,51
+51,Myiothlypis fulvicauda,Buff-rumped Warbler,321,9,150,16,155
+52,Trogon tenellus,Graceful Black-throated Trogon,302,9,101,174,27
+53,Automolus exsertus,Chiriqui Foliage-gleaner,301,5,111,183,7
+54,Myiozetetes cayanensis,Rusty-margined Flycatcher,298,2,0,0,298
+55,Vireolanius pulchellus,Green Shrike-Vireo,285,6,121,164,0
+56,Pionus menstruus,Blue-headed Parrot,272,9,100,47,125
+57,Lipaugus unirufus,Rufous Piha,260,7,185,74,1
+58,Spizaetus tyrannus,Black Hawk-Eagle,254,5,212,13,29
+59,Myiozetetes granadensis,Grey-capped Flycatcher,251,2,0,0,251
+60,Poecilotriccus sylvia,Slaty-headed Tody-Flycatcher,240,5,0,79,161
+61,Dryocopus lineatus,Lineated Woodpecker,234,7,3,40,191
+62,Galbula ruficauda,Rufous-tailed Jacamar,229,8,27,131,71
+63,Pachysylvia decurtata,Lesser Greenlet,199,10,86,48,65
+64,Patagioenas cayennensis,Pale-vented Pigeon,177,4,4,1,172
+65,Lophotriccus pileatus,Scale-crested Pygmy Tyrant,175,5,85,90,0
+66,Ramphocaenus melanurus,Trilling Gnatwren,173,5,100,73,0
+67,Microcerculus marginatus,Southern Nightingale-Wren,170,7,50,120,0
+68,Amazona autumnalis,Red-lored Amazon,167,9,1,30,136
+69,Elaenia flavogaster,Yellow-bellied Elaenia,149,2,0,0,149
+70,Piaya cayana,Common Squirrel-Cuckoo,145,10,49,36,60
+71,Contopus virens,Eastern Wood Pewee,143,7,91,51,1
+72,Myiophobus fasciatus,Bran-colored Flycatcher,140,2,0,0,140
+73,Ara macao,Scarlet Macaw,139,8,70,31,38
+74,Xiphorhynchus susurrans,Cocoa Woodcreeper,118,10,7,68,43
+75,Trogon caligatus,Gartered Trogon,114,10,55,49,10
+76,Turdus grayi,Clay-colored Thrush,94,7,0,49,45
+77,Crotophaga ani,Smooth-billed Ani,91,2,0,0,91
+78,Myiodynastes maculatus,Streaked Flycatcher,90,6,0,31,59
+79,Synallaxis brachyura,Slaty Spinetail,86,2,0,0,86
+80,Contopus sordidulus,Western Wood Pewee,85,8,40,20,25
+81,Amaurolimnas concolor,Uniform Crake,81,4,0,3,78
+82,Platyrinchus coronatus,Golden-crowned Spadebill,74,4,72,2,0
+83,Dendrocolaptes sanctithomae,Northern Barred Woodcreeper,72,9,22,43,7
+84,Thamnophilus doliatus,Barred Antshrike,69,2,0,0,69
+85,Pachyramphus polychopterus,White-winged Becard,60,4,0,2,58
+86,Tolmomyias sulphurescens,Yellow-olive Flatbill,58,7,23,24,11
+87,Lanio leucothorax,White-throated Shrike-Tanager,57,3,57,0,0
+88,Tapera naevia,Striped Cuckoo,53,2,0,0,53
+89,Onychorhynchus coronatus,Tropical Royal Flycatcher,50,5,18,21,11
+90,Ortalis cinereiceps,Grey-headed Chachalaca,49,4,0,0,49
+91,Dendrocincla anabatina,Tawny-winged Woodcreeper,48,10,24,16,8
+92,Stilpnia larvata,Golden-hooded Tanager,47,2,0,0,47
+93,Campephilus guatemalensis,Pale-billed Woodpecker,46,4,43,2,1
+94,Leptodon cayanensis,Grey-headed Kite,45,6,14,24,7
+95,Eucometis penicillata,Grey-headed Tanager,38,8,20,5,13
+96,Zimmerius parvus,Mistletoe Tyrannulet,38,6,4,8,26
+97,Empidonax alnorum,Alder Flycatcher,37,3,0,1,36
+98,Xenops mexicanus,Northern Plain Xenops,37,10,9,17,11
+99,Saltator striatipectus,Streaked Saltator,35,1,0,0,35
+100,Hylocichla mustelina,Wood Thrush,30,3,6,24,0
+101,Hylophilus flavipes,Scrub Greenlet,30,1,0,0,30
+102,Catharus ustulatus,Swainson's Thrush,29,5,1,22,6
+103,Mniotilta varia,Black-and-white Warbler,29,1,0,0,29
+104,Phaethornis longirostris,Long-billed Hermit,29,9,11,12,6
+105,Pionus senilis,White-crowned Parrot,29,9,15,10,4
+106,Amazilia tzacatl,Rufous-tailed Hummingbird,28,3,0,2,26
+107,Lophostrix cristata,Crested Owl,28,4,18,8,2
+108,Manacus aurantiacus,Orange-collared Manakin,25,4,0,17,8
+109,Xiphorhynchus lachrymosus,Black-striped Woodcreeper,25,6,18,7,0
+110,Automolus virgatus,Western Woodhaunter,23,6,21,1,1
+111,Cyanocorax morio,Brown Jay,23,5,0,17,6
+112,Gymnopithys bicolor,Bicolored Antbird,23,6,13,10,0
+113,Mionectes oleagineus,Ochre-bellied Flycatcher,23,8,7,9,7
+114,Driophlox atrimaxillaris,Black-cheeked Ant Tanager,22,6,5,12,5
+115,Lepidocolaptes souleyetii,Streak-headed Woodcreeper,22,5,0,6,16
+116,Thraupis palmarum,Palm Tanager,22,1,0,0,22
+117,Dendrocygna autumnalis,Black-bellied Whistling Duck,21,3,2,0,19
+118,Hylopezus perspicillatus,Streak-chested Antpitta,21,6,6,15,0
+119,Rhytipterna holerythra,Rufous Mourner,21,5,13,3,5
+120,Geotrygon montana,Ruddy Quail-Dove,20,1,0,0,20
+121,Henicorhina leucosticta,White-breasted Wood Wren,19,4,17,1,1
+122,Crax rubra,Great Curassow,18,6,4,14,0
+123,Odontophorus gujanensis,Marbled Wood Quail,17,2,17,0,0
+124,Tachyphonus rufus,White-lined Tanager,17,1,0,0,17
+125,Cantorchilus leucotis,Buff-breasted Wren,16,3,2,13,1
+126,Cantorchilus nigricapillus,Bay Wren,15,4,0,13,2
+127,Contopus cooperi,Olive-sided Flycatcher,15,4,8,4,3
+128,Melanerpes rubricapillus,Red-crowned Woodpecker,15,2,0,0,15
+129,Thamnophilus atrinucha,Black-crowned Antshrike,15,6,2,6,7
+130,Coereba flaveola,Bananaquit,14,4,1,8,5
+131,Geothlypis formosa,Kentucky Warbler,13,2,0,0,13
+132,Leptotila cassinii,Grey-chested Dove,13,5,1,3,9
+133,Nyctibius griseus,Common Potoo,13,2,0,1,12
+134,Capsiempis flaveola,Yellow Tyrannulet,12,2,0,0,12
+135,Ceratopipra mentalis,Red-capped Manakin,12,3,10,2,0
+136,Trogon bairdii,Baird's Trogon,12,5,3,5,4
+137,Euphonia luteicapilla,Yellow-crowned Euphonia,11,1,0,0,11
+138,Phaethornis striigularis,Stripe-throated Hermit,11,2,8,0,3
+139,Astur cooperii,Cooper's Hawk,10,3,6,3,1
+140,Daptrius chimachima,Yellow-headed Caracara,10,3,2,0,8
+141,Melanerpes pucherani,Black-cheeked Woodpecker,10,1,10,0,0
+142,Oncostoma cinereigulare,Northern Bentbill,10,5,0,9,1
+143,Chiroxiphia linearis,Long-tailed Manakin,8,6,6,1,1
+144,Cinclus mexicanus,American Dipper,8,4,2,5,1
+145,Micrastur ruficollis,Barred Forest Falcon,8,3,0,8,0
+146,Polioptila bilineata,White-browed Gnatcatcher,8,3,1,5,2
+147,Coccyzus americanus,Yellow-billed Cuckoo,7,4,0,6,1
+148,Patagioenas subvinacea,Ruddy Pigeon,7,3,0,7,0
+149,Baryphthengus martii,Rufous Motmot,6,4,0,5,1
+150,Empidonax virescens,Acadian Flycatcher,6,3,2,4,0
+151,Ramphastos sulfuratus,Keel-billed Toucan,6,5,1,3,2
+152,Setophaga pensylvanica,Chestnut-sided Warbler,6,3,0,1,5
+153,Thamnistes anabatinus,Russet Antshrike,6,1,6,0,0
+154,Buteo platypterus,Broad-winged Hawk,5,2,4,1,0
+155,Driophlox fuscicauda,Red-throated Ant Tanager,5,2,5,0,0
+156,Geothlypis philadelphia,Mourning Warbler,5,2,0,0,5
+157,Parkesia motacilla,Louisiana Waterthrush,5,3,3,0,2
+158,Vireo flavifrons,Yellow-throated Vireo,5,3,2,2,1
+159,Catharus fuscescens,Veery,4,3,0,2,2
+160,Cyclarhis gujanensis,Rufous-browed Peppershrike,4,1,4,0,0
+161,Empidonax minimus,Least Flycatcher,4,2,0,1,3
+162,Falco rufigularis,Bat Falcon,4,1,4,0,0
+163,Megaceryle torquata,Ringed Kingfisher,4,2,2,0,2
+164,Megascops choliba,Tropical Screech Owl,4,3,0,1,3
+165,Mesembrinibis cayennensis,Green Ibis,4,3,0,2,2
+166,Pachyramphus aglaiae,Rose-throated Becard,4,2,0,0,4
+167,Querula purpurata,Purple-throated Fruitcrow,4,2,0,4,0
+168,Tityra semifasciata,Masked Tityra,4,1,4,0,0
+169,Turdus assimilis,White-throated Thrush,4,2,0,1,3
+170,Vireo chivi,Chivi Vireo,4,2,0,0,4
+171,Zenaida macroura,Mourning Dove,4,3,2,1,1
+172,Botaurus exilis,Least Bittern,3,2,2,0,1
+173,Cardellina pusilla,Wilson's Warbler,3,2,0,0,3
+174,Cyanocorax affinis,Black-chested Jay,3,2,2,0,1
+175,Cymbilaimus lineatus,Fasciated Antshrike,3,3,0,2,1
+176,Electron platyrhynchum,Broad-billed Motmot,3,2,2,0,1
+177,Euphonia gouldi,Olive-backed Euphonia,3,1,0,0,3
+178,Melanerpes formicivorus,Acorn Woodpecker,3,2,0,1,2
+179,Myiornis atricapillus,Black-capped Pygmy Tyrant,3,3,1,1,1
+180,Piranga olivacea,Scarlet Tanager,3,3,0,1,2
+181,Seiurus aurocapilla,Ovenbird,3,2,2,1,0
+182,Spiza americana,Dickcissel,3,1,0,0,3
+183,Tyrannus tyrannus,Eastern Kingbird,3,2,2,0,1
+184,Antrostomus carolinensis,Chuck-will's-widow,2,1,0,2,0
+185,Automolus cervinigularis,Fawn-throated Foliage-gleaner,2,1,2,0,0
+186,Bartramia longicauda,Upland Sandpiper,2,2,0,0,2
+187,Euphonia imitans,Spot-crowned Euphonia,2,1,0,0,2
+188,Legatus leucophaius,Piratic Flycatcher,2,1,0,0,2
+189,Leiothlypis peregrina,Tennessee Warbler,2,2,0,1,1
+190,Myiarchus tyrannulus,Brown-crested Flycatcher,2,2,0,0,2
+191,Notharchus hyperrhynchus,White-necked Puffbird,2,1,2,0,0
+192,Pandion haliaetus,Osprey,2,1,2,0,0
+193,Piranga flava,Hepatic Tanager,2,1,0,0,2
+194,Pyrilia haematotis,Brown-hooded Parrot,2,1,2,0,0
+195,Saltator atriceps,Black-headed Saltator,2,2,0,0,2
+196,Sayornis nigricans,Black Phoebe,2,2,0,1,1
+197,Setophaga discolor,Prairie Warbler,2,1,2,0,0
+198,Setophaga tigrina,Cape May Warbler,2,1,2,0,0
+199,Sphyrapicus varius,Yellow-bellied Sapsucker,2,1,2,0,0
+200,Trogon collaris,Collared Trogon,2,2,0,2,0
+201,Tyrannulus elatus,Yellow-crowned Tyrannulet,2,1,2,0,0
+202,Vireo olivaceus,Red-eyed Vireo,2,2,0,1,1
+203,Amblycercus holosericeus,Yellow-billed Cacique,1,1,0,0,1
+204,Archilochus colubris,Ruby-throated Hummingbird,1,1,0,0,1
+205,Ardea herodias,Great Blue Heron,1,1,0,1,0
+206,Campylorhynchus capistratus,Rufous-backed Wren,1,1,0,0,1
+207,Cantorchilus modestus,Cabanis's Wren,1,1,0,0,1
+208,Ceratopipra erythrocephala,Golden-headed Manakin,1,1,0,1,0
+209,Chiroxiphia lanceolata,Lance-tailed Manakin,1,1,0,0,1
+210,Chloroceryle amazona,Amazon Kingfisher,1,1,0,0,1
+211,Chordeiles minor,Common Nighthawk,1,1,0,0,1
+212,Clibanornis rubiginosus,Ruddy Foliage-gleaner,1,1,0,0,1
+213,Columbina inca,Inca Dove,1,1,0,1,0
+214,Contopus bogotensis,Northern Tropical Pewee,1,1,0,0,1
+215,Cyanerpes cyaneus,Red-legged Honeycreeper,1,1,0,0,1
+216,Dysithamnus mentalis,Plain Antvireo,1,1,0,0,1
+217,Eumomota superciliosa,Turquoise-browed Motmot,1,1,0,1,0
+218,Euphonia minuta,White-vented Euphonia,1,1,0,0,1
+219,Harpagus bidentatus,Double-toothed Kite,1,1,1,0,0
+220,Icteria virens,Yellow-breasted Chat,1,1,0,0,1
+221,Leucophaeus pipixcan,Franklin's Gull,1,1,0,1,0
+222,Mareca americana,American Wigeon,1,1,0,0,1
+223,Megaceryle alcyon,Belted Kingfisher,1,1,0,0,1
+224,Microbates cinereiventris,Tawny-faced Gnatwren,1,1,0,0,1
+225,Myiodynastes luteiventris,Sulphur-bellied Flycatcher,1,1,0,1,0
+226,Myrmotherula axillaris,White-flanked Antwren,1,1,0,1,0
+227,Ornithion semiflavum,Yellow-bellied Tyrannulet,1,1,0,0,1
+228,Parkesia noveboracensis,Northern Waterthrush,1,1,0,0,1
+229,Piranga ludoviciana,Western Tanager,1,1,0,0,1
+230,Procnias tricarunculatus,Three-wattled Bellbird,1,1,0,0,1
+231,Pteroglossus torquatus,Collared Aracari,1,1,0,1,0
+232,Rhynchocyclus brevirostris,Eye-ringed Flatbill,1,1,1,0,0
+233,Setophaga magnolia,Magnolia Warbler,1,1,0,0,1
+234,Setophaga striata,Blackpoll Warbler,1,1,0,0,1
+235,Sporophila funerea,Thick-billed Seed Finch,1,1,0,0,1
+236,Stelgidopteryx serripennis,Northern Rough-winged Swallow,1,1,0,0,1
+237,Tringa melanoleuca,Greater Yellowlegs,1,1,0,1,0
+238,Tringa solitaria,Solitary Sandpiper,1,1,0,1,0
+239,Vanellus chilensis,Southern Lapwing,1,1,0,0,1
+240,Vireo flavoviridis,Yellow-green Vireo,1,1,0,0,1
+241,Zenaida asiatica,White-winged Dove,1,1,0,1,0

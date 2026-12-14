@@ -1,0 +1,242 @@
+status,scientific_name,common_name,detections
+exclusive_forest_type_i,Automolus cervinigularis,Fawn-throated Foliage-gleaner,2
+exclusive_forest_type_i,Cyclarhis gujanensis,Rufous-browed Peppershrike,4
+exclusive_forest_type_i,Driophlox fuscicauda,Red-throated Ant Tanager,5
+exclusive_forest_type_i,Falco rufigularis,Bat Falcon,4
+exclusive_forest_type_i,Harpagus bidentatus,Double-toothed Kite,1
+exclusive_forest_type_i,Lanio leucothorax,White-throated Shrike-Tanager,57
+exclusive_forest_type_i,Melanerpes pucherani,Black-cheeked Woodpecker,10
+exclusive_forest_type_i,Notharchus hyperrhynchus,White-necked Puffbird,2
+exclusive_forest_type_i,Odontophorus gujanensis,Marbled Wood Quail,17
+exclusive_forest_type_i,Pandion haliaetus,Osprey,2
+exclusive_forest_type_i,Pyrilia haematotis,Brown-hooded Parrot,2
+exclusive_forest_type_i,Rhynchocyclus brevirostris,Eye-ringed Flatbill,1
+exclusive_forest_type_i,Setophaga discolor,Prairie Warbler,2
+exclusive_forest_type_i,Setophaga tigrina,Cape May Warbler,2
+exclusive_forest_type_i,Sphyrapicus varius,Yellow-bellied Sapsucker,2
+exclusive_forest_type_i,Thamnistes anabatinus,Russet Antshrike,6
+exclusive_forest_type_i,Tityra semifasciata,Masked Tityra,4
+exclusive_forest_type_i,Tyrannulus elatus,Yellow-crowned Tyrannulet,2
+exclusive_forest_type_ii,Antrostomus carolinensis,Chuck-will's-widow,2
+exclusive_forest_type_ii,Ardea herodias,Great Blue Heron,1
+exclusive_forest_type_ii,Ceratopipra erythrocephala,Golden-headed Manakin,1
+exclusive_forest_type_ii,Columbina inca,Inca Dove,1
+exclusive_forest_type_ii,Eumomota superciliosa,Turquoise-browed Motmot,1
+exclusive_forest_type_ii,Leucophaeus pipixcan,Franklin's Gull,1
+exclusive_forest_type_ii,Micrastur ruficollis,Barred Forest Falcon,8
+exclusive_forest_type_ii,Myiodynastes luteiventris,Sulphur-bellied Flycatcher,1
+exclusive_forest_type_ii,Myrmotherula axillaris,White-flanked Antwren,1
+exclusive_forest_type_ii,Patagioenas subvinacea,Ruddy Pigeon,7
+exclusive_forest_type_ii,Pteroglossus torquatus,Collared Aracari,1
+exclusive_forest_type_ii,Querula purpurata,Purple-throated Fruitcrow,4
+exclusive_forest_type_ii,Tringa melanoleuca,Greater Yellowlegs,1
+exclusive_forest_type_ii,Tringa solitaria,Solitary Sandpiper,1
+exclusive_forest_type_ii,Trogon collaris,Collared Trogon,2
+exclusive_forest_type_ii,Zenaida asiatica,White-winged Dove,1
+exclusive_forest_type_iii,Amblycercus holosericeus,Yellow-billed Cacique,1
+exclusive_forest_type_iii,Archilochus colubris,Ruby-throated Hummingbird,1
+exclusive_forest_type_iii,Arremonops conirostris,Black-striped Sparrow,558
+exclusive_forest_type_iii,Bartramia longicauda,Upland Sandpiper,2
+exclusive_forest_type_iii,Campylorhynchus capistratus,Rufous-backed Wren,1
+exclusive_forest_type_iii,Cantorchilus modestus,Cabanis's Wren,1
+exclusive_forest_type_iii,Capsiempis flaveola,Yellow Tyrannulet,12
+exclusive_forest_type_iii,Cardellina pusilla,Wilson's Warbler,3
+exclusive_forest_type_iii,Chiroxiphia lanceolata,Lance-tailed Manakin,1
+exclusive_forest_type_iii,Chloroceryle amazona,Amazon Kingfisher,1
+exclusive_forest_type_iii,Chordeiles minor,Common Nighthawk,1
+exclusive_forest_type_iii,Clibanornis rubiginosus,Ruddy Foliage-gleaner,1
+exclusive_forest_type_iii,Columbina talpacoti,Ruddy Ground Dove,4168
+exclusive_forest_type_iii,Contopus bogotensis,Northern Tropical Pewee,1
+exclusive_forest_type_iii,Crotophaga ani,Smooth-billed Ani,91
+exclusive_forest_type_iii,Cyanerpes cyaneus,Red-legged Honeycreeper,1
+exclusive_forest_type_iii,Dysithamnus mentalis,Plain Antvireo,1
+exclusive_forest_type_iii,Elaenia flavogaster,Yellow-bellied Elaenia,149
+exclusive_forest_type_iii,Euphonia gouldi,Olive-backed Euphonia,3
+exclusive_forest_type_iii,Euphonia imitans,Spot-crowned Euphonia,2
+exclusive_forest_type_iii,Euphonia luteicapilla,Yellow-crowned Euphonia,11
+exclusive_forest_type_iii,Euphonia minuta,White-vented Euphonia,1
+exclusive_forest_type_iii,Geothlypis formosa,Kentucky Warbler,13
+exclusive_forest_type_iii,Geothlypis philadelphia,Mourning Warbler,5
+exclusive_forest_type_iii,Geotrygon montana,Ruddy Quail-Dove,20
+exclusive_forest_type_iii,Hylophilus flavipes,Scrub Greenlet,30
+exclusive_forest_type_iii,Icteria virens,Yellow-breasted Chat,1
+exclusive_forest_type_iii,Laterallus albigularis,White-throated Crake,1434
+exclusive_forest_type_iii,Legatus leucophaius,Piratic Flycatcher,2
+exclusive_forest_type_iii,Mareca americana,American Wigeon,1
+exclusive_forest_type_iii,Megaceryle alcyon,Belted Kingfisher,1
+exclusive_forest_type_iii,Melanerpes rubricapillus,Red-crowned Woodpecker,15
+exclusive_forest_type_iii,Microbates cinereiventris,Tawny-faced Gnatwren,1
+exclusive_forest_type_iii,Mniotilta varia,Black-and-white Warbler,29
+exclusive_forest_type_iii,Myiarchus tyrannulus,Brown-crested Flycatcher,2
+exclusive_forest_type_iii,Myiophobus fasciatus,Bran-colored Flycatcher,140
+exclusive_forest_type_iii,Myiozetetes cayanensis,Rusty-margined Flycatcher,298
+exclusive_forest_type_iii,Myiozetetes granadensis,Grey-capped Flycatcher,251
+exclusive_forest_type_iii,Myiozetetes similis,Social Flycatcher,330
+exclusive_forest_type_iii,Ornithion semiflavum,Yellow-bellied Tyrannulet,1
+exclusive_forest_type_iii,Ortalis cinereiceps,Grey-headed Chachalaca,49
+exclusive_forest_type_iii,Pachyramphus aglaiae,Rose-throated Becard,4
+exclusive_forest_type_iii,Parkesia noveboracensis,Northern Waterthrush,1
+exclusive_forest_type_iii,Piranga flava,Hepatic Tanager,2
+exclusive_forest_type_iii,Piranga ludoviciana,Western Tanager,1
+exclusive_forest_type_iii,Procnias tricarunculatus,Three-wattled Bellbird,1
+exclusive_forest_type_iii,Saltator atriceps,Black-headed Saltator,2
+exclusive_forest_type_iii,Saltator striatipectus,Streaked Saltator,35
+exclusive_forest_type_iii,Setophaga magnolia,Magnolia Warbler,1
+exclusive_forest_type_iii,Setophaga striata,Blackpoll Warbler,1
+exclusive_forest_type_iii,Spiza americana,Dickcissel,3
+exclusive_forest_type_iii,Sporophila funerea,Thick-billed Seed Finch,1
+exclusive_forest_type_iii,Stelgidopteryx serripennis,Northern Rough-winged Swallow,1
+exclusive_forest_type_iii,Stilpnia larvata,Golden-hooded Tanager,47
+exclusive_forest_type_iii,Synallaxis albescens,Pale-breasted Spinetail,21650
+exclusive_forest_type_iii,Synallaxis brachyura,Slaty Spinetail,86
+exclusive_forest_type_iii,Tachyphonus rufus,White-lined Tanager,17
+exclusive_forest_type_iii,Tapera naevia,Striped Cuckoo,53
+exclusive_forest_type_iii,Thamnophilus doliatus,Barred Antshrike,69
+exclusive_forest_type_iii,Thraupis episcopus,Blue-grey Tanager,337
+exclusive_forest_type_iii,Thraupis palmarum,Palm Tanager,22
+exclusive_forest_type_iii,Vanellus chilensis,Southern Lapwing,1
+exclusive_forest_type_iii,Vireo chivi,Chivi Vireo,4
+exclusive_forest_type_iii,Vireo flavoviridis,Yellow-green Vireo,1
+exclusive_forest_type_iii,Volatinia jacarina,Blue-black Grassquit,1010
+shared_all_three,Amazona autumnalis,Red-lored Amazon,167
+shared_all_three,Amazona farinosa,Mealy Amazon,3330
+shared_all_three,Ara macao,Scarlet Macaw,139
+shared_all_three,Aramides cajaneus,Grey-cowled Wood Rail,1712
+shared_all_three,Arremon aurantiirostris,Orange-billed Sparrow,3640
+shared_all_three,Astur cooperii,Cooper's Hawk,10
+shared_all_three,Attila spadiceus,Bright-rumped Attila,6406
+shared_all_three,Automolus exsertus,Chiriqui Foliage-gleaner,301
+shared_all_three,Automolus virgatus,Western Woodhaunter,23
+shared_all_three,Cacicus uropygialis,Scarlet-rumped Cacique,788
+shared_all_three,Campephilus guatemalensis,Pale-billed Woodpecker,46
+shared_all_three,Cantorchilus leucotis,Buff-breasted Wren,16
+shared_all_three,Cantorchilus semibadius,Riverside Wren,1987
+shared_all_three,Catharus ustulatus,Swainson's Thrush,29
+shared_all_three,Cercomacroides tyrannina,Dusky Antbird,2469
+shared_all_three,Chiroxiphia linearis,Long-tailed Manakin,8
+shared_all_three,Cinclus mexicanus,American Dipper,8
+shared_all_three,Coereba flaveola,Bananaquit,14
+shared_all_three,Contopus cooperi,Olive-sided Flycatcher,15
+shared_all_three,Contopus sordidulus,Western Wood Pewee,85
+shared_all_three,Contopus virens,Eastern Wood Pewee,143
+shared_all_three,Crypturellus soui,Little Tinamou,4482
+shared_all_three,Cyanoloxia cyanoides,Blue-black Grosbeak,477
+shared_all_three,Dendrocincla anabatina,Tawny-winged Woodcreeper,48
+shared_all_three,Dendrocolaptes sanctithomae,Northern Barred Woodcreeper,72
+shared_all_three,Driophlox atrimaxillaris,Black-cheeked Ant Tanager,22
+shared_all_three,Dryocopus lineatus,Lineated Woodpecker,234
+shared_all_three,Empidonax flaviventris,Yellow-bellied Flycatcher,1544
+shared_all_three,Eucometis penicillata,Grey-headed Tanager,38
+shared_all_three,Formicarius analis,Black-faced Antthrush,6805
+shared_all_three,Galbula ruficauda,Rufous-tailed Jacamar,229
+shared_all_three,Glyphorynchus spirurus,Wedge-billed Woodcreeper,452
+shared_all_three,Henicorhina leucosticta,White-breasted Wood Wren,19
+shared_all_three,Herpetotheres cachinnans,Laughing Falcon,1257
+shared_all_three,Lepidothrix velutina,Velvety Manakin,451
+shared_all_three,Leptodon cayanensis,Grey-headed Kite,45
+shared_all_three,Leptotila cassinii,Grey-chested Dove,13
+shared_all_three,Leptotila verreauxi,White-tipped Dove,3362
+shared_all_three,Lipaugus unirufus,Rufous Piha,260
+shared_all_three,Lophostrix cristata,Crested Owl,28
+shared_all_three,Megarynchus pitangua,Boat-billed Flycatcher,514
+shared_all_three,Micrastur semitorquatus,Collared Forest Falcon,2097
+shared_all_three,Microrhopias quixensis,Dot-winged Antwren,1544
+shared_all_three,Mionectes oleagineus,Ochre-bellied Flycatcher,23
+shared_all_three,Momotus lessonii,Lesson's Motmot,1704
+shared_all_three,Myiarchus crinitus,Great Crested Flycatcher,2735
+shared_all_three,Myiarchus tuberculifer,Dusky-capped Flycatcher,457
+shared_all_three,Myiornis atricapillus,Black-capped Pygmy Tyrant,3
+shared_all_three,Myiothlypis fulvicauda,Buff-rumped Warbler,321
+shared_all_three,Onychorhynchus coronatus,Tropical Royal Flycatcher,50
+shared_all_three,Pachysylvia decurtata,Lesser Greenlet,199
+shared_all_three,Patagioenas cayennensis,Pale-vented Pigeon,177
+shared_all_three,Patagioenas nigrirostris,Short-billed Pigeon,3419
+shared_all_three,Penelope purpurascens,Crested Guan,584
+shared_all_three,Phaethornis longirostris,Long-billed Hermit,29
+shared_all_three,Piaya cayana,Common Squirrel-Cuckoo,145
+shared_all_three,Pionus menstruus,Blue-headed Parrot,272
+shared_all_three,Pionus senilis,White-crowned Parrot,29
+shared_all_three,Piranga rubra,Summer Tanager,938
+shared_all_three,Pitangus sulphuratus,Great Kiskadee,3103
+shared_all_three,Poliocrania exsul,Chestnut-backed Antbird,49874
+shared_all_three,Polioptila bilineata,White-browed Gnatcatcher,8
+shared_all_three,Pulsatrix perspicillata,Spectacled Owl,577
+shared_all_three,Ramphastos ambiguus,Yellow-throated Toucan,29446
+shared_all_three,Ramphastos sulfuratus,Keel-billed Toucan,6
+shared_all_three,Rhytipterna holerythra,Rufous Mourner,21
+shared_all_three,Rupornis magnirostris,Roadside Hawk,714
+shared_all_three,Spizaetus tyrannus,Black Hawk-Eagle,254
+shared_all_three,Strix virgata,Mottled Owl,323
+shared_all_three,Taraba major,Great Antshrike,3454
+shared_all_three,Thamnophilus atrinucha,Black-crowned Antshrike,15
+shared_all_three,Thamnophilus bridgesi,Black-hooded Antshrike,3676
+shared_all_three,Tinamus major,Great Tinamou,1816
+shared_all_three,Tolmomyias sulphurescens,Yellow-olive Flatbill,58
+shared_all_three,Trogon bairdii,Baird's Trogon,12
+shared_all_three,Trogon caligatus,Gartered Trogon,114
+shared_all_three,Trogon massena,Slaty-tailed Trogon,648
+shared_all_three,Trogon tenellus,Graceful Black-throated Trogon,302
+shared_all_three,Tunchiornis ochraceiceps,Ochre-crowned Greenlet,1270
+shared_all_three,Vireo flavifrons,Yellow-throated Vireo,5
+shared_all_three,Xenops mexicanus,Northern Plain Xenops,37
+shared_all_three,Xiphorhynchus susurrans,Cocoa Woodcreeper,118
+shared_all_three,Zenaida macroura,Mourning Dove,4
+shared_all_three,Zimmerius parvus,Mistletoe Tyrannulet,38
+shared_forest_type_i_and_forest_type_ii,Buteo platypterus,Broad-winged Hawk,5
+shared_forest_type_i_and_forest_type_ii,Ceratopipra mentalis,Red-capped Manakin,12
+shared_forest_type_i_and_forest_type_ii,Crax rubra,Great Curassow,18
+shared_forest_type_i_and_forest_type_ii,Empidonax virescens,Acadian Flycatcher,6
+shared_forest_type_i_and_forest_type_ii,Gymnopithys bicolor,Bicolored Antbird,23
+shared_forest_type_i_and_forest_type_ii,Hylocichla mustelina,Wood Thrush,30
+shared_forest_type_i_and_forest_type_ii,Hylopezus perspicillatus,Streak-chested Antpitta,21
+shared_forest_type_i_and_forest_type_ii,Lophotriccus pileatus,Scale-crested Pygmy Tyrant,175
+shared_forest_type_i_and_forest_type_ii,Microcerculus marginatus,Southern Nightingale-Wren,170
+shared_forest_type_i_and_forest_type_ii,Platyrinchus coronatus,Golden-crowned Spadebill,74
+shared_forest_type_i_and_forest_type_ii,Ramphocaenus melanurus,Trilling Gnatwren,173
+shared_forest_type_i_and_forest_type_ii,Seiurus aurocapilla,Ovenbird,3
+shared_forest_type_i_and_forest_type_ii,Vireolanius pulchellus,Green Shrike-Vireo,285
+shared_forest_type_i_and_forest_type_ii,Xiphorhynchus lachrymosus,Black-striped Woodcreeper,25
+shared_forest_type_i_and_forest_type_iii,Botaurus exilis,Least Bittern,3
+shared_forest_type_i_and_forest_type_iii,Cyanocorax affinis,Black-chested Jay,3
+shared_forest_type_i_and_forest_type_iii,Daptrius chimachima,Yellow-headed Caracara,10
+shared_forest_type_i_and_forest_type_iii,Dendrocygna autumnalis,Black-bellied Whistling Duck,21
+shared_forest_type_i_and_forest_type_iii,Electron platyrhynchum,Broad-billed Motmot,3
+shared_forest_type_i_and_forest_type_iii,Megaceryle torquata,Ringed Kingfisher,4
+shared_forest_type_i_and_forest_type_iii,Parkesia motacilla,Louisiana Waterthrush,5
+shared_forest_type_i_and_forest_type_iii,Phaethornis striigularis,Stripe-throated Hermit,11
+shared_forest_type_i_and_forest_type_iii,Tyrannus tyrannus,Eastern Kingbird,3
+shared_forest_type_ii_and_forest_type_iii,Amaurolimnas concolor,Uniform Crake,81
+shared_forest_type_ii_and_forest_type_iii,Amazilia tzacatl,Rufous-tailed Hummingbird,28
+shared_forest_type_ii_and_forest_type_iii,Baryphthengus martii,Rufous Motmot,6
+shared_forest_type_ii_and_forest_type_iii,Brotogeris jugularis,Orange-chinned Parakeet,543
+shared_forest_type_ii_and_forest_type_iii,Cantorchilus nigricapillus,Bay Wren,15
+shared_forest_type_ii_and_forest_type_iii,Catharus fuscescens,Veery,4
+shared_forest_type_ii_and_forest_type_iii,Claravis pretiosa,Blue Ground Dove,1059
+shared_forest_type_ii_and_forest_type_iii,Coccyzus americanus,Yellow-billed Cuckoo,7
+shared_forest_type_ii_and_forest_type_iii,Cyanocorax morio,Brown Jay,23
+shared_forest_type_ii_and_forest_type_iii,Cymbilaimus lineatus,Fasciated Antshrike,3
+shared_forest_type_ii_and_forest_type_iii,Empidonax alnorum,Alder Flycatcher,37
+shared_forest_type_ii_and_forest_type_iii,Empidonax minimus,Least Flycatcher,4
+shared_forest_type_ii_and_forest_type_iii,Leiothlypis peregrina,Tennessee Warbler,2
+shared_forest_type_ii_and_forest_type_iii,Lepidocolaptes souleyetii,Streak-headed Woodcreeper,22
+shared_forest_type_ii_and_forest_type_iii,Manacus aurantiacus,Orange-collared Manakin,25
+shared_forest_type_ii_and_forest_type_iii,Megascops choliba,Tropical Screech Owl,4
+shared_forest_type_ii_and_forest_type_iii,Melanerpes formicivorus,Acorn Woodpecker,3
+shared_forest_type_ii_and_forest_type_iii,Mesembrinibis cayennensis,Green Ibis,4
+shared_forest_type_ii_and_forest_type_iii,Myiodynastes maculatus,Streaked Flycatcher,90
+shared_forest_type_ii_and_forest_type_iii,Nyctibius griseus,Common Potoo,13
+shared_forest_type_ii_and_forest_type_iii,Nyctidromus albicollis,Pauraque,367
+shared_forest_type_ii_and_forest_type_iii,Oncostoma cinereigulare,Northern Bentbill,10
+shared_forest_type_ii_and_forest_type_iii,Pachyramphus polychopterus,White-winged Becard,60
+shared_forest_type_ii_and_forest_type_iii,Pheugopedius fasciatoventris,Black-bellied Wren,607
+shared_forest_type_ii_and_forest_type_iii,Piranga olivacea,Scarlet Tanager,3
+shared_forest_type_ii_and_forest_type_iii,Poecilotriccus sylvia,Slaty-headed Tody-Flycatcher,240
+shared_forest_type_ii_and_forest_type_iii,Ramphocelus passerinii,Scarlet-rumped Tanager,3061
+shared_forest_type_ii_and_forest_type_iii,Saltator maximus,Buff-throated Saltator,473
+shared_forest_type_ii_and_forest_type_iii,Sayornis nigricans,Black Phoebe,2
+shared_forest_type_ii_and_forest_type_iii,Setophaga pensylvanica,Chestnut-sided Warbler,6
+shared_forest_type_ii_and_forest_type_iii,Todirostrum cinereum,Common Tody-Flycatcher,784
+shared_forest_type_ii_and_forest_type_iii,Turdus assimilis,White-throated Thrush,4
+shared_forest_type_ii_and_forest_type_iii,Turdus grayi,Clay-colored Thrush,94
+shared_forest_type_ii_and_forest_type_iii,Tyrannus melancholicus,Tropical Kingbird,667
+shared_forest_type_ii_and_forest_type_iii,Vireo olivaceus,Red-eyed Vireo,2

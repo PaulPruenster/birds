@@ -1,0 +1,4 @@
+forest_a,forest_b,shared_species,union_species,jaccard_similarity,jaccard_distance
+forest_type_i,forest_type_ii,98,176,0.5568,0.4432
+forest_type_i,forest_type_iii,93,225,0.4133,0.5867
+forest_type_ii,forest_type_iii,119,223,0.5336,0.4664

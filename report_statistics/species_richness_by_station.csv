@@ -1,0 +1,14 @@
+station,forest_type,forest_label,detections,species
+2MA02704,forest_type_i,I (primary forest),1167,19
+2MA02811,forest_type_iii,III (young secondary forest),2756,55
+2MA03552,forest_type_iii,III (young secondary forest),27239,119
+2MA03751,forest_type_i,I (primary forest),26498,90
+2MA03752,forest_type_ii,II (older secondary forest),13415,73
+2MA04879,forest_type_i,I (primary forest),11082,46
+2MA04892,forest_type_ii,II (older secondary forest),18546,93
+2MA05051,forest_type_iii,III (young secondary forest),13401,87
+2MA05072,forest_type_i,I (primary forest),12510,67
+2MA05116,forest_type_ii,II (older secondary forest),7032,100
+2MA05136,forest_type_ii,II (older secondary forest),14815,93
+2MA05139,forest_type_iii,III (young secondary forest),35196,129
+2MA05140,forest_type_i,I (primary forest),9229,64

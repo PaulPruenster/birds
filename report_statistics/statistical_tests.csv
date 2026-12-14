@@ -1,0 +1,5 @@
+test,comparison,statistic,df,p_value,p_holm,significant_0.05
+Kruskal-Wallis,I vs II vs III,4.843,2,0.088789,,no
+Dunn post-hoc,forest_type_i vs forest_type_ii,-1.9165,,0.055297,0.165892,no
+Dunn post-hoc,forest_type_i vs forest_type_iii,-1.8207,,0.068652,0.165892,no
+Dunn post-hoc,forest_type_ii vs forest_type_iii,0.0909,,0.927565,0.927565,no

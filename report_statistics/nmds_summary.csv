@@ -1,0 +1,5 @@
+metric,value
+n_stations,13
+stress_1,0.0838
+dissimilarity,Jaccard distance (1 - Jaccard index)
+dimensions,2

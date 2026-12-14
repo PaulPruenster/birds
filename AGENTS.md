@@ -30,6 +30,11 @@ be ambiguous; newer analyses deliberately key on `scientific_name` and only carr
 - `make_figures.py` needs **Pillow**, which is *not* declared in `pyproject.toml`, and
   hard-codes Linux DejaVu font paths under `/usr/share/fonts/...` (will fail on Windows
   without adjustment).
+- `report_statistics/analyze_report_stats.py` needs **numpy** and **scipy**, also not
+  declared in `pyproject.toml`. They were installed with `pip install --user` here;
+  add them to the project dependencies if this workflow becomes official.
+- `report_statistics/make_figures.py` needs **matplotlib** and **matplotlib-venn**
+  (also undeclared); it writes `report_statistics/figures/*.png`.
 - `main.py` is an untouched template (`print("Hello from birds!")`) — ignore it.
 - Root `README.md` is empty. Do not assume it documents anything.
 
@@ -48,6 +53,7 @@ analysis_conf0.5/
   make_figures.py                   Pillow-only figure generation (6 PNGs)
 count_species/                      Legacy pandas exploration of data.xlsx / data_new.csv
 non_bird_detections/                Tables of non-avian false positives (humpback whale etc.)
+report_statistics/                  Report-style statistics: top species, richness tests, Jaccard, NMDS
 unique_forest_type/                 Legacy Excel-based analysis + validation scripts
   data/{one,two,three}/*.xlsx       BirdNET Excel exports (sheets: Beobachtungen,
                                     HaeufigeArten_conf>0.8)

@@ -1,0 +1,14 @@
+station,forest_type,forest_label,nmds1,nmds2
+2MA02704,forest_type_i,I (primary forest),0.1489,-0.1546
+2MA02811,forest_type_iii,III (young secondary forest),0.0965,0.0322
+2MA03552,forest_type_iii,III (young secondary forest),0.0242,0.1428
+2MA03751,forest_type_i,I (primary forest),-0.071,-0.0063
+2MA03752,forest_type_ii,II (older secondary forest),-0.0379,-0.0129
+2MA04879,forest_type_i,I (primary forest),-0.0788,-0.1385
+2MA04892,forest_type_ii,II (older secondary forest),-0.0313,0.0054
+2MA05051,forest_type_iii,III (young secondary forest),0.016,-0.0036
+2MA05072,forest_type_i,I (primary forest),-0.0447,-0.0474
+2MA05116,forest_type_ii,II (older secondary forest),0.0169,0.0667
+2MA05136,forest_type_ii,II (older secondary forest),-0.0247,0.0309
+2MA05139,forest_type_iii,III (young secondary forest),0.0053,0.162
+2MA05140,forest_type_i,I (primary forest),-0.0194,-0.0767
