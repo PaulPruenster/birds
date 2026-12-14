@@ -2,13 +2,16 @@
 """Unique-forest-type and species-count analysis for the new data.
 
 Input : analysis_conf0.5/new_data/Forest_Type_{I,II,III}/*.csv
-Output: analysis_conf0.5/results/              (species lists, scientific + common name)
-        analysis_conf0.5/results/summary_all.csv
+Output: analysis_conf0.5/results_conf0.5/     (species lists, scientific + common name)
+        analysis_conf0.5/results_conf0.5/summary_all.csv
         analysis_conf0.5/species_counts_conf0.5/
 
 The input CSVs are already filtered to Confidence >= 0.5. Use
 --min-confidence to apply a stricter threshold (e.g. 0.8) and
 --results-dir/--counts-dir to write elsewhere.
+
+Known non-bird false positives (mammals) are excluded from all outputs; their
+raw detections remain in new_data/ and are documented in non_bird_detections/.
 
 Standard library only (no pandas required).
 """
@@ -28,6 +31,16 @@ FOREST_TYPES = [
     ("forest_type_iii", "Forest_Type_III"),
 ]
 
+# Non-avian BirdNET false positives (all mammals). Kept in the raw CSVs for
+# reference but never included in species lists, counts or summaries.
+EXCLUDED_SCIENTIFIC_NAMES = {
+    "alouatta palliata",     # mantled howler monkey
+    "canis latrans",         # coyote
+    "cebus capucinus",       # Colombian white-throated capuchin
+    "megaptera novaeangliae",  # humpback whale
+    "potos flavus",          # kinkajou
+}
+
 
 def read_rows(folder, min_confidence):
     """Read every CSV in a forest folder, keeping rows >= min_confidence."""
@@ -37,12 +50,13 @@ def read_rows(folder, min_confidence):
             for raw in csv.DictReader(handle):
                 if float(raw["Confidence"]) < min_confidence:
                     continue
+                scientific_name = (raw.get("Scientific name") or "").strip()
+                if scientific_name.lower() in EXCLUDED_SCIENTIFIC_NAMES:
+                    continue
                 rows.append(
                     {
                         "common_name": (raw.get("Common name") or "").strip(),
-                        "scientific_name": (
-                            raw.get("Scientific name") or ""
-                        ).strip(),
+                        "scientific_name": scientific_name,
                     }
                 )
     return rows

@@ -47,6 +47,7 @@ analysis_conf0.5/
   results_conf0.5/, results_conf0.8/, species_counts_conf0.{5,8}/, figures/
   make_figures.py                   Pillow-only figure generation (6 PNGs)
 count_species/                      Legacy pandas exploration of data.xlsx / data_new.csv
+non_bird_detections/                Tables of non-avian false positives (humpback whale etc.)
 unique_forest_type/                 Legacy Excel-based analysis + validation scripts
   data/{one,two,three}/*.xlsx       BirdNET Excel exports (sheets: Beobachtungen,
                                     HaeufigeArten_conf>0.8)
@@ -78,8 +79,14 @@ auto-generated `README.md` to `--out-dir`. Output tables: `species_by_forest.csv
 | --- | ---: | ---: | --- |
 | `datanew`, `> 0.8` | 13,058 | 145 | 63 / 92 / 111 |
 | `datanew`, all confidence | 3,133,848 | 518 | 330 / 392 / 518 |
-| `analysis_conf0.5/new_data`, `>= 0.5` | 423,039 | 420 | 252 / 292 / 361 |
-| same data, `>= 0.8` | 192,911 | 243 | 126 / 151 / 193 |
+| `analysis_conf0.5/new_data`, `>= 0.5` | 422,870 | 415 | 250 / 288 / 356 |
+| same data, `>= 0.8` | 192,886 | 241 | 125 / 149 / 193 |
+
+Non-bird false positives are excluded from every `analysis_conf0.5` output via
+`EXCLUDED_SCIENTIFIC_NAMES` in `analyze_conf05.py`: *Canis latrans*, *Alouatta
+palliata*, *Cebus capucinus*, *Megaptera novaeangliae*, *Potos flavus*. Only the
+coyote rows were deleted from raw `new_data/`; the other non-bird detections remain
+in the raw CSVs and are documented in `non_bird_detections/`.
 
 ## Conventions and gotchas
 
@@ -96,11 +103,11 @@ auto-generated `README.md` to `--out-dir`. Output tables: `species_by_forest.csv
    review the diff. Never add raw `datanew/**/*.csv` files — they are deliberately ignored.
 4. **Fresh clones have no uncompressed `datanew` CSVs.** The `.csv.gz` files are the source
    of truth; `datanew_analysis.py` handles both transparently.
-5. **`analysis_conf0.5` output-directory mismatch.** The committed folders are
-   `results_conf0.5/` and `results_conf0.8/`, but `analyze_conf05.py` defaults to
-   `results/` and `make_figures.py` reads `results/` and `results_conf0.8/`. To reproduce
-   the committed state, pass `--results-dir results_conf0.5 --counts-dir
-   species_counts_conf0.5` (and the `0.8` equivalents), or fix both scripts together.
+5. **`analysis_conf0.5` output-directory mismatch (partially fixed).** The committed
+   folders are `results_conf0.5/` and `results_conf0.8/`. `make_figures.py` now reads
+   `results_conf0.5/`, but `analyze_conf05.py` still defaults to `results/`; pass
+   `--results-dir results_conf0.5 --counts-dir species_counts_conf0.5` (and the `0.8`
+   equivalents) to reproduce the committed state.
 6. **Legacy `unique_forest_type/` scripts use relative paths** (`data/`,
    `results_common_name/`, `results_scientific_name/`) and only work when run with that
    directory as the working directory. They also use a mix of common and scientific names,

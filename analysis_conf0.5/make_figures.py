@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 BASE_DIR = Path(__file__).resolve().parent
-RESULTS_05 = BASE_DIR / "results"
+RESULTS_05 = BASE_DIR / "results_conf0.5"
 RESULTS_08 = BASE_DIR / "results_conf0.8"
 COUNTS_05 = BASE_DIR / "species_counts_conf0.5"
 COUNTS_08 = BASE_DIR / "species_counts_conf0.8"
