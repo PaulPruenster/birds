@@ -1,0 +1,12 @@
+forest_type,forest_label,n_sites,mean_species,sd_species,min_species,max_species
+forest_type_i,I (primary forest),1,67.92,15.69,46,90
+forest_type_i,I (primary forest),2,93.41,12.36,77,107
+forest_type_i,I (primary forest),3,111.3,8.75,96,117
+forest_type_i,I (primary forest),4,125.0,0.0,125,125
+forest_type_ii,II (older secondary forest),1,89.24,10.42,73,100
+forest_type_ii,II (older secondary forest),2,119.9,8.74,107,132
+forest_type_ii,II (older secondary forest),3,136.92,7.08,126,146
+forest_type_ii,II (older secondary forest),4,149.0,0.0,149,149
+forest_type_iii,III (young secondary forest),1,100.97,42.77,55,159
+forest_type_iii,III (young secondary forest),2,151.83,37.53,102,189
+forest_type_iii,III (young secondary forest),3,193.0,0.0,193,193

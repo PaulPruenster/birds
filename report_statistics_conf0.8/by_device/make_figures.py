@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate figures from the report-style statistics in report_statistics/.
+"""Generate figures from the report-style statistics in report_statistics_conf0.8/by_device/.
 
 Reads the CSV outputs of analyze_report_stats.py and writes PNGs to
-report_statistics/figures/. Mirrors the report's figures: richness boxplot,
+report_statistics_conf0.8/by_device/figures/. Mirrors the report's figures: richness boxplot,
 exclusive/shared Venn diagram, Jaccard-based NMDS, plus a top-species bar chart
 and a Jaccard heatmap.
 

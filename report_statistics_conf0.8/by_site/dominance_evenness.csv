@@ -1,0 +1,4 @@
+forest_type,forest_label,n_species,total_detections,shannon_H,pielou_evenness_J,simpson_1_minus_D,berger_parker_dominance,top5_share
+forest_type_i,I (primary forest),125,60486,2.391,0.4952,0.8136,0.3335,0.7417
+forest_type_ii,II (older secondary forest),149,53808,2.46,0.4916,0.7873,0.4208,0.7079
+forest_type_iii,III (young secondary forest),193,78592,3.0396,0.5776,0.8954,0.2755,0.5375

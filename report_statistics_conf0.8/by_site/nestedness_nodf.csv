@@ -1,0 +1,9 @@
+metric,value
+NODF,66.2
+NODF_rows,67.2221
+NODF_cols,66.1977
+null_mean,50.4349
+null_sd,0.6476
+z,24.3454
+p_value,0.002
+n_perm,500

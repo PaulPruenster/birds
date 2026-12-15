@@ -1,0 +1,242 @@
+scientific_name,common_name,best_forest,IndVal,specificity_A,fidelity_B,p_value,significant_0.05,sites_present,total_detections
+Ortalis cinereiceps,Grey-headed Chachalaca,forest_type_iii,1.0,1.0,1.0,0.006,yes,3,49
+Claravis pretiosa,Blue Ground Dove,forest_type_iii,0.9928,0.9928,1.0,0.172,no,7,1059
+Leptotila verreauxi,White-tipped Dove,forest_type_iii,0.9791,0.9791,1.0,0.048,yes,6,3362
+Amazona farinosa,Mealy Amazon,forest_type_i,0.9745,0.9745,1.0,0.281,no,10,3330
+Aramides cajaneus,Grey-cowled Wood Rail,forest_type_iii,0.9565,0.9565,1.0,0.023,yes,8,1712
+Automolus virgatus,Western Woodhaunter,forest_type_i,0.9484,0.9484,1.0,0.018,yes,6,23
+Oncostoma cinereigulare,Northern Bentbill,forest_type_ii,0.9403,0.9403,1.0,0.019,yes,5,10
+Crypturellus soui,Little Tinamou,forest_type_iii,0.9359,0.9359,1.0,0.035,yes,9,4482
+Cercomacroides tyrannina,Dusky Antbird,forest_type_iii,0.9307,0.9307,1.0,0.077,no,6,2469
+Rupornis magnirostris,Roadside Hawk,forest_type_iii,0.9302,0.9302,1.0,0.136,no,8,714
+Amazona autumnalis,Red-lored Amazon,forest_type_iii,0.9213,0.9213,1.0,0.167,no,8,167
+Tunchiornis ochraceiceps,Ochre-crowned Greenlet,forest_type_i,0.9209,0.9209,1.0,0.028,yes,8,1270
+Glyphorynchus spirurus,Wedge-billed Woodcreeper,forest_type_ii,0.9096,0.9096,1.0,0.156,no,8,452
+Lepidothrix velutina,Velvety Manakin,forest_type_i,0.8828,0.8828,1.0,0.097,no,6,451
+Crax rubra,Great Curassow,forest_type_ii,0.8596,0.8596,1.0,0.067,no,6,18
+Chiroxiphia linearis,Long-tailed Manakin,forest_type_i,0.84,0.84,1.0,0.034,yes,6,8
+Myiodynastes maculatus,Streaked Flycatcher,forest_type_iii,0.8354,0.8354,1.0,0.033,yes,5,90
+Cyanocorax morio,Brown Jay,forest_type_ii,0.8322,0.8322,1.0,0.051,no,5,23
+Strix virgata,Mottled Owl,forest_type_ii,0.8237,0.8237,1.0,0.198,no,7,323
+Microrhopias quixensis,Dot-winged Antwren,forest_type_ii,0.8183,0.8183,1.0,0.206,no,10,1544
+Xiphorhynchus lachrymosus,Black-striped Woodcreeper,forest_type_i,0.8182,0.8182,1.0,0.089,no,6,25
+Lipaugus unirufus,Rufous Piha,forest_type_i,0.8119,0.8119,1.0,0.177,no,7,260
+Momotus lessonii,Lesson's Motmot,forest_type_ii,0.81,0.81,1.0,0.03,yes,10,1704
+Cantorchilus semibadius,Riverside Wren,forest_type_ii,0.7775,0.7775,1.0,0.198,no,11,1987
+Thamnophilus bridgesi,Black-hooded Antshrike,forest_type_ii,0.7745,0.7745,1.0,0.042,yes,11,3676
+Herpetotheres cachinnans,Laughing Falcon,forest_type_iii,0.7696,0.7696,1.0,0.163,no,9,1257
+Patagioenas subvinacea,Ruddy Pigeon,forest_type_ii,0.75,1.0,0.75,0.047,yes,3,7
+Micrastur ruficollis,Barred Forest Falcon,forest_type_ii,0.75,1.0,0.75,0.05,no,3,8
+Lanio leucothorax,White-throated Shrike-Tanager,forest_type_i,0.75,1.0,0.75,0.053,no,3,57
+Platyrinchus coronatus,Golden-crowned Spadebill,forest_type_i,0.7383,0.9844,0.75,0.075,no,4,74
+Patagioenas nigrirostris,Short-billed Pigeon,forest_type_iii,0.7309,0.7309,1.0,0.309,no,11,3419
+Megarynchus pitangua,Boat-billed Flycatcher,forest_type_iii,0.7257,0.7257,1.0,0.223,no,9,514
+Arremon aurantiirostris,Orange-billed Sparrow,forest_type_i,0.7255,0.7255,1.0,0.197,no,11,3640
+Cyanoloxia cyanoides,Blue-black Grosbeak,forest_type_i,0.7238,0.7238,1.0,0.479,no,11,477
+Dendrocolaptes sanctithomae,Northern Barred Woodcreeper,forest_type_ii,0.7218,0.7218,1.0,0.213,no,9,72
+Micrastur semitorquatus,Collared Forest Falcon,forest_type_ii,0.7121,0.7121,1.0,0.257,no,10,2097
+Turdus grayi,Clay-colored Thrush,forest_type_iii,0.7101,0.7101,1.0,0.138,no,6,94
+Xiphorhynchus susurrans,Cocoa Woodcreeper,forest_type_ii,0.7041,0.7041,1.0,0.316,no,9,118
+Trogon tenellus,Graceful Black-throated Trogon,forest_type_ii,0.704,0.704,1.0,0.153,no,9,302
+Gymnopithys bicolor,Bicolored Antbird,forest_type_i,0.6947,0.6947,1.0,0.161,no,6,23
+Coccyzus americanus,Yellow-billed Cuckoo,forest_type_ii,0.6848,0.913,0.75,0.064,no,4,7
+Formicarius analis,Black-faced Antthrush,forest_type_i,0.6785,0.6785,1.0,0.279,no,11,6805
+Baryphthengus martii,Rufous Motmot,forest_type_ii,0.6731,0.8974,0.75,0.174,no,4,6
+Cacicus uropygialis,Scarlet-rumped Cacique,forest_type_ii,0.6686,0.6686,1.0,0.492,no,11,788
+Myiarchus tyrannulus,Brown-crested Flycatcher,forest_type_iii,0.6667,1.0,0.6667,0.049,yes,2,2
+Laterallus albigularis,White-throated Crake,forest_type_iii,0.6667,1.0,0.6667,0.053,no,2,1434
+Vireo chivi,Chivi Vireo,forest_type_iii,0.6667,1.0,0.6667,0.055,no,2,4
+Bartramia longicauda,Upland Sandpiper,forest_type_iii,0.6667,1.0,0.6667,0.057,no,2,2
+Geothlypis formosa,Kentucky Warbler,forest_type_iii,0.6667,1.0,0.6667,0.059,no,2,13
+Pachyramphus aglaiae,Rose-throated Becard,forest_type_iii,0.6667,1.0,0.6667,0.059,no,2,4
+Taraba major,Great Antshrike,forest_type_iii,0.6648,0.9972,0.6667,0.517,no,6,3454
+Pitangus sulphuratus,Great Kiskadee,forest_type_iii,0.6622,0.9933,0.6667,0.482,no,6,3103
+Pheugopedius fasciatoventris,Black-bellied Wren,forest_type_ii,0.6616,0.8822,0.75,0.346,no,6,607
+Ramphocelus passerinii,Scarlet-rumped Tanager,forest_type_iii,0.6614,0.9921,0.6667,0.174,no,3,3061
+Pachyramphus polychopterus,White-winged Becard,forest_type_iii,0.6582,0.9872,0.6667,0.147,no,3,60
+Piaya cayana,Common Squirrel-Cuckoo,forest_type_iii,0.6531,0.6531,1.0,0.442,no,9,145
+Pionus senilis,White-crowned Parrot,forest_type_i,0.6522,0.6522,1.0,0.389,no,9,29
+Ramphastos ambiguus,Yellow-throated Toucan,forest_type_i,0.6499,0.6499,1.0,0.3,no,11,29446
+Attila spadiceus,Bright-rumped Attila,forest_type_iii,0.6298,0.6298,1.0,0.706,no,11,6406
+Penelope purpurascens,Crested Guan,forest_type_i,0.6282,0.8375,0.75,0.524,no,9,584
+Setophaga pensylvanica,Chestnut-sided Warbler,forest_type_iii,0.6202,0.9302,0.6667,0.154,no,3,6
+Dryocopus lineatus,Lineated Woodpecker,forest_type_iii,0.6148,0.9221,0.6667,0.473,no,6,234
+Empidonax flaviventris,Yellow-bellied Flycatcher,forest_type_i,0.6139,0.6139,1.0,0.758,no,11,1544
+Saltator maximus,Buff-throated Saltator,forest_type_iii,0.6106,0.9159,0.6667,0.345,no,5,473
+Hylopezus perspicillatus,Streak-chested Antpitta,forest_type_ii,0.6105,0.814,0.75,0.25,no,5,21
+Tinamus major,Great Tinamou,forest_type_ii,0.6105,0.6105,1.0,0.536,no,8,1816
+Myiarchus crinitus,Great Crested Flycatcher,forest_type_i,0.6069,0.8092,0.75,0.812,no,9,2735
+Microcerculus marginatus,Southern Nightingale-Wren,forest_type_ii,0.6058,0.8077,0.75,0.289,no,7,170
+Myiothlypis fulvicauda,Buff-rumped Warbler,forest_type_i,0.6055,0.6055,1.0,0.524,no,8,321
+Poliocrania exsul,Chestnut-backed Antbird,forest_type_ii,0.5927,0.5927,1.0,0.501,no,11,49874
+Lepidocolaptes souleyetii,Streak-headed Woodcreeper,forest_type_iii,0.5845,0.8767,0.6667,0.293,no,4,22
+Trogon massena,Slaty-tailed Trogon,forest_type_i,0.5818,0.5818,1.0,0.876,no,10,648
+Pulsatrix perspicillata,Spectacled Owl,forest_type_iii,0.5727,0.5727,1.0,0.77,no,11,577
+Leptotila cassinii,Grey-chested Dove,forest_type_iii,0.5714,0.8571,0.6667,0.351,no,5,13
+Pachysylvia decurtata,Lesser Greenlet,forest_type_i,0.5712,0.5712,1.0,0.759,no,10,199
+Trogon caligatus,Gartered Trogon,forest_type_ii,0.5688,0.5688,1.0,0.63,no,9,114
+Poecilotriccus sylvia,Slaty-headed Tody-Flycatcher,forest_type_iii,0.5631,0.8446,0.6667,0.284,no,4,240
+Piranga olivacea,Scarlet Tanager,forest_type_iii,0.5614,0.8421,0.6667,0.215,no,3,3
+Manacus aurantiacus,Orange-collared Manakin,forest_type_iii,0.5565,0.5565,1.0,0.3,no,4,25
+Mionectes oleagineus,Ochre-bellied Flycatcher,forest_type_iii,0.5385,0.5385,1.0,0.503,no,8,23
+Xenops mexicanus,Northern Plain Xenops,forest_type_iii,0.5301,0.5301,1.0,0.612,no,8,37
+Piranga rubra,Summer Tanager,forest_type_iii,0.5301,0.7951,0.6667,0.77,no,9,938
+Ramphocaenus melanurus,Trilling Gnatwren,forest_type_i,0.5292,0.7056,0.75,0.349,no,5,173
+Vireolanius pulchellus,Green Shrike-Vireo,forest_type_ii,0.5276,0.7034,0.75,0.523,no,6,285
+Galbula ruficauda,Rufous-tailed Jacamar,forest_type_ii,0.5254,0.7005,0.75,0.61,no,7,229
+Driophlox atrimaxillaris,Black-cheeked Ant Tanager,forest_type_ii,0.5081,0.6774,0.75,0.492,no,6,22
+Myiarchus tuberculifer,Dusky-capped Flycatcher,forest_type_i,0.5004,0.6672,0.75,0.956,no,10,457
+Querula purpurata,Purple-throated Fruitcrow,forest_type_ii,0.5,1.0,0.5,0.257,no,2,4
+Trogon collaris,Collared Trogon,forest_type_ii,0.5,1.0,0.5,0.271,no,2,2
+Driophlox fuscicauda,Red-throated Ant Tanager,forest_type_i,0.5,1.0,0.5,0.277,no,2,5
+Odontophorus gujanensis,Marbled Wood Quail,forest_type_i,0.5,1.0,0.5,0.298,no,2,17
+Leptodon cayanensis,Grey-headed Kite,forest_type_ii,0.5,0.6667,0.75,0.421,no,5,45
+Eucometis penicillata,Grey-headed Tanager,forest_type_i,0.4953,0.6604,0.75,0.64,no,7,38
+Contopus virens,Eastern Wood Pewee,forest_type_ii,0.4924,0.4924,1.0,0.779,no,7,143
+Lophotriccus pileatus,Scale-crested Pygmy Tyrant,forest_type_ii,0.4871,0.6495,0.75,0.466,no,5,175
+Catharus fuscescens,Veery,forest_type_iii,0.4848,0.7273,0.6667,0.187,no,3,4
+Campephilus guatemalensis,Pale-billed Woodpecker,forest_type_i,0.4808,0.9617,0.5,0.661,no,4,46
+Dendrocincla anabatina,Tawny-winged Woodcreeper,forest_type_i,0.4773,0.6364,0.75,0.902,no,9,48
+Henicorhina leucosticta,White-breasted Wood Wren,forest_type_i,0.4685,0.937,0.5,0.678,no,4,19
+Thamnophilus atrinucha,Black-crowned Antshrike,forest_type_iii,0.4667,0.7,0.6667,0.571,no,5,15
+Pionus menstruus,Blue-headed Parrot,forest_type_iii,0.4626,0.694,0.6667,0.791,no,8,272
+Cantorchilus nigricapillus,Bay Wren,forest_type_ii,0.4596,0.9192,0.5,0.42,no,4,15
+Hylocichla mustelina,Wood Thrush,forest_type_ii,0.4375,0.875,0.5,0.386,no,3,30
+Phaethornis longirostris,Long-billed Hermit,forest_type_ii,0.4145,0.5526,0.75,0.907,no,8,29
+Empidonax virescens,Acadian Flycatcher,forest_type_ii,0.3889,0.7778,0.5,0.532,no,3,6
+Cymbilaimus lineatus,Fasciated Antshrike,forest_type_ii,0.3889,0.7778,0.5,0.694,no,3,3
+Trogon bairdii,Baird's Trogon,forest_type_iii,0.381,0.5714,0.6667,0.729,no,5,12
+Cinclus mexicanus,American Dipper,forest_type_ii,0.3723,0.7447,0.5,0.658,no,4,8
+Rhytipterna holerythra,Rufous Mourner,forest_type_i,0.3699,0.7398,0.5,0.777,no,5,21
+Automolus exsertus,Chiriqui Foliage-gleaner,forest_type_ii,0.3654,0.7307,0.5,0.813,no,5,301
+Parkesia motacilla,Louisiana Waterthrush,forest_type_i,0.3621,0.7241,0.5,0.701,no,3,5
+Contopus sordidulus,Western Wood Pewee,forest_type_ii,0.35,0.35,1.0,0.98,no,7,85
+Ara macao,Scarlet Macaw,forest_type_iii,0.3339,0.5008,0.6667,0.964,no,7,139
+Arremonops conirostris,Black-striped Sparrow,forest_type_iii,0.3333,1.0,0.3333,0.243,no,1,558
+Saltator striatipectus,Streaked Saltator,forest_type_iii,0.3333,1.0,0.3333,0.243,no,1,35
+Setophaga striata,Blackpoll Warbler,forest_type_iii,0.3333,1.0,0.3333,0.253,no,1,1
+Cantorchilus modestus,Cabanis's Wren,forest_type_iii,0.3333,1.0,0.3333,0.256,no,1,1
+Elaenia flavogaster,Yellow-bellied Elaenia,forest_type_iii,0.3333,1.0,0.3333,0.256,no,1,149
+Euphonia minuta,White-vented Euphonia,forest_type_iii,0.3333,1.0,0.3333,0.256,no,1,1
+Mareca americana,American Wigeon,forest_type_iii,0.3333,1.0,0.3333,0.256,no,1,1
+Synallaxis albescens,Pale-breasted Spinetail,forest_type_iii,0.3333,1.0,0.3333,0.258,no,1,21650
+Contopus bogotensis,Northern Tropical Pewee,forest_type_iii,0.3333,1.0,0.3333,0.26,no,1,1
+Euphonia luteicapilla,Yellow-crowned Euphonia,forest_type_iii,0.3333,1.0,0.3333,0.26,no,1,11
+Capsiempis flaveola,Yellow Tyrannulet,forest_type_iii,0.3333,1.0,0.3333,0.261,no,1,12
+Piranga ludoviciana,Western Tanager,forest_type_iii,0.3333,1.0,0.3333,0.262,no,1,1
+Cardellina pusilla,Wilson's Warbler,forest_type_iii,0.3333,1.0,0.3333,0.263,no,1,3
+Mniotilta varia,Black-and-white Warbler,forest_type_iii,0.3333,1.0,0.3333,0.263,no,1,29
+Spiza americana,Dickcissel,forest_type_iii,0.3333,1.0,0.3333,0.264,no,1,3
+Geothlypis philadelphia,Mourning Warbler,forest_type_iii,0.3333,1.0,0.3333,0.265,no,1,5
+Vanellus chilensis,Southern Lapwing,forest_type_iii,0.3333,1.0,0.3333,0.266,no,1,1
+Vireo flavoviridis,Yellow-green Vireo,forest_type_iii,0.3333,1.0,0.3333,0.267,no,1,1
+Thraupis episcopus,Blue-grey Tanager,forest_type_iii,0.3333,1.0,0.3333,0.269,no,1,337
+Hylophilus flavipes,Scrub Greenlet,forest_type_iii,0.3333,1.0,0.3333,0.27,no,1,30
+Thraupis palmarum,Palm Tanager,forest_type_iii,0.3333,1.0,0.3333,0.271,no,1,22
+Chloroceryle amazona,Amazon Kingfisher,forest_type_iii,0.3333,1.0,0.3333,0.272,no,1,1
+Crotophaga ani,Smooth-billed Ani,forest_type_iii,0.3333,1.0,0.3333,0.272,no,1,91
+Megaceryle alcyon,Belted Kingfisher,forest_type_iii,0.3333,1.0,0.3333,0.272,no,1,1
+Campylorhynchus capistratus,Rufous-backed Wren,forest_type_iii,0.3333,1.0,0.3333,0.273,no,1,1
+Myiozetetes similis,Social Flycatcher,forest_type_iii,0.3333,1.0,0.3333,0.273,no,1,330
+Stilpnia larvata,Golden-hooded Tanager,forest_type_iii,0.3333,1.0,0.3333,0.273,no,1,47
+Tachyphonus rufus,White-lined Tanager,forest_type_iii,0.3333,1.0,0.3333,0.273,no,1,17
+Melanerpes rubricapillus,Red-crowned Woodpecker,forest_type_iii,0.3333,1.0,0.3333,0.275,no,1,15
+Stelgidopteryx serripennis,Northern Rough-winged Swallow,forest_type_iii,0.3333,1.0,0.3333,0.275,no,1,1
+Volatinia jacarina,Blue-black Grassquit,forest_type_iii,0.3333,1.0,0.3333,0.275,no,1,1010
+Synallaxis brachyura,Slaty Spinetail,forest_type_iii,0.3333,1.0,0.3333,0.276,no,1,86
+Tapera naevia,Striped Cuckoo,forest_type_iii,0.3333,1.0,0.3333,0.276,no,1,53
+Chordeiles minor,Common Nighthawk,forest_type_iii,0.3333,1.0,0.3333,0.277,no,1,1
+Columbina talpacoti,Ruddy Ground Dove,forest_type_iii,0.3333,1.0,0.3333,0.277,no,1,4168
+Euphonia gouldi,Olive-backed Euphonia,forest_type_iii,0.3333,1.0,0.3333,0.277,no,1,3
+Icteria virens,Yellow-breasted Chat,forest_type_iii,0.3333,1.0,0.3333,0.279,no,1,1
+Piranga flava,Hepatic Tanager,forest_type_iii,0.3333,1.0,0.3333,0.279,no,1,2
+Archilochus colubris,Ruby-throated Hummingbird,forest_type_iii,0.3333,1.0,0.3333,0.28,no,1,1
+Procnias tricarunculatus,Three-wattled Bellbird,forest_type_iii,0.3333,1.0,0.3333,0.28,no,1,1
+Saltator atriceps,Black-headed Saltator,forest_type_iii,0.3333,1.0,0.3333,0.28,no,1,2
+Myiozetetes granadensis,Grey-capped Flycatcher,forest_type_iii,0.3333,1.0,0.3333,0.281,no,1,251
+Parkesia noveboracensis,Northern Waterthrush,forest_type_iii,0.3333,1.0,0.3333,0.281,no,1,1
+Myiophobus fasciatus,Bran-colored Flycatcher,forest_type_iii,0.3333,1.0,0.3333,0.283,no,1,140
+Thamnophilus doliatus,Barred Antshrike,forest_type_iii,0.3333,1.0,0.3333,0.285,no,1,69
+Amblycercus holosericeus,Yellow-billed Cacique,forest_type_iii,0.3333,1.0,0.3333,0.286,no,1,1
+Clibanornis rubiginosus,Ruddy Foliage-gleaner,forest_type_iii,0.3333,1.0,0.3333,0.286,no,1,1
+Myiozetetes cayanensis,Rusty-margined Flycatcher,forest_type_iii,0.3333,1.0,0.3333,0.286,no,1,298
+Sporophila funerea,Thick-billed Seed Finch,forest_type_iii,0.3333,1.0,0.3333,0.286,no,1,1
+Cyanerpes cyaneus,Red-legged Honeycreeper,forest_type_iii,0.3333,1.0,0.3333,0.287,no,1,1
+Dysithamnus mentalis,Plain Antvireo,forest_type_iii,0.3333,1.0,0.3333,0.288,no,1,1
+Legatus leucophaius,Piratic Flycatcher,forest_type_iii,0.3333,1.0,0.3333,0.288,no,1,2
+Microbates cinereiventris,Tawny-faced Gnatwren,forest_type_iii,0.3333,1.0,0.3333,0.289,no,1,1
+Chiroxiphia lanceolata,Lance-tailed Manakin,forest_type_iii,0.3333,1.0,0.3333,0.29,no,1,1
+Euphonia imitans,Spot-crowned Euphonia,forest_type_iii,0.3333,1.0,0.3333,0.293,no,1,2
+Ornithion semiflavum,Yellow-bellied Tyrannulet,forest_type_iii,0.3333,1.0,0.3333,0.295,no,1,1
+Geotrygon montana,Ruddy Quail-Dove,forest_type_iii,0.3333,1.0,0.3333,0.305,no,1,20
+Setophaga magnolia,Magnolia Warbler,forest_type_iii,0.3333,1.0,0.3333,0.308,no,1,1
+Nyctidromus albicollis,Pauraque,forest_type_iii,0.332,0.9959,0.3333,0.673,no,3,367
+Tyrannus melancholicus,Tropical Kingbird,forest_type_iii,0.3316,0.9949,0.3333,0.482,no,2,667
+Empidonax alnorum,Alder Flycatcher,forest_type_iii,0.3299,0.9897,0.3333,0.512,no,2,37
+Patagioenas cayennensis,Pale-vented Pigeon,forest_type_iii,0.3297,0.9892,0.3333,0.655,no,3,177
+Amaurolimnas concolor,Uniform Crake,forest_type_iii,0.3286,0.9858,0.3333,0.664,no,3,81
+Amazilia tzacatl,Rufous-tailed Hummingbird,forest_type_iii,0.324,0.972,0.3333,0.482,no,2,28
+Nyctibius griseus,Common Potoo,forest_type_iii,0.3232,0.9697,0.3333,0.507,no,2,13
+Todirostrum cinereum,Common Tody-Flycatcher,forest_type_iii,0.3219,0.9656,0.3333,0.682,no,3,784
+Brotogeris jugularis,Orange-chinned Parakeet,forest_type_iii,0.3211,0.9634,0.3333,0.763,no,4,543
+Dendrocygna autumnalis,Black-bellied Whistling Duck,forest_type_iii,0.3207,0.962,0.3333,0.506,no,2,21
+Mesembrinibis cayennensis,Green Ibis,forest_type_ii,0.3182,0.6364,0.5,0.719,no,3,4
+Ramphastos sulfuratus,Keel-billed Toucan,forest_type_ii,0.3182,0.6364,0.5,0.934,no,4,6
+Daptrius chimachima,Yellow-headed Caracara,forest_type_iii,0.3048,0.9143,0.3333,0.466,no,2,10
+Turdus assimilis,White-throated Thrush,forest_type_iii,0.2963,0.8889,0.3333,0.49,no,2,4
+Empidonax minimus,Least Flycatcher,forest_type_iii,0.2963,0.8889,0.3333,0.493,no,2,4
+Megascops choliba,Tropical Screech Owl,forest_type_iii,0.2963,0.8889,0.3333,0.507,no,2,4
+Onychorhynchus coronatus,Tropical Royal Flycatcher,forest_type_iii,0.2862,0.4293,0.6667,0.933,no,5,50
+Zimmerius parvus,Mistletoe Tyrannulet,forest_type_iii,0.2842,0.8525,0.3333,0.929,no,5,38
+Melanerpes formicivorus,Acorn Woodpecker,forest_type_iii,0.2807,0.8421,0.3333,0.525,no,2,3
+Tolmomyias sulphurescens,Yellow-olive Flatbill,forest_type_ii,0.2763,0.5526,0.5,0.985,no,6,58
+Catharus ustulatus,Swainson's Thrush,forest_type_iii,0.2735,0.4103,0.6667,0.833,no,4,29
+Antrostomus carolinensis,Chuck-will's-widow,forest_type_ii,0.25,1.0,0.25,1.0,no,1,2
+Ardea herodias,Great Blue Heron,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Automolus cervinigularis,Fawn-throated Foliage-gleaner,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Ceratopipra erythrocephala,Golden-headed Manakin,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Columbina inca,Inca Dove,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Cyclarhis gujanensis,Rufous-browed Peppershrike,forest_type_i,0.25,1.0,0.25,1.0,no,1,4
+Eumomota superciliosa,Turquoise-browed Motmot,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Falco rufigularis,Bat Falcon,forest_type_i,0.25,1.0,0.25,1.0,no,1,4
+Harpagus bidentatus,Double-toothed Kite,forest_type_i,0.25,1.0,0.25,1.0,no,1,1
+Leucophaeus pipixcan,Franklin's Gull,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Melanerpes pucherani,Black-cheeked Woodpecker,forest_type_i,0.25,1.0,0.25,1.0,no,1,10
+Myiodynastes luteiventris,Sulphur-bellied Flycatcher,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Myrmotherula axillaris,White-flanked Antwren,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Notharchus hyperrhynchus,White-necked Puffbird,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Pandion haliaetus,Osprey,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Pteroglossus torquatus,Collared Aracari,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Pyrilia haematotis,Brown-hooded Parrot,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Rhynchocyclus brevirostris,Eye-ringed Flatbill,forest_type_i,0.25,1.0,0.25,1.0,no,1,1
+Setophaga discolor,Prairie Warbler,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Setophaga tigrina,Cape May Warbler,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Sphyrapicus varius,Yellow-bellied Sapsucker,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Thamnistes anabatinus,Russet Antshrike,forest_type_i,0.25,1.0,0.25,1.0,no,1,6
+Tityra semifasciata,Masked Tityra,forest_type_i,0.25,1.0,0.25,1.0,no,1,4
+Tringa melanoleuca,Greater Yellowlegs,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Tringa solitaria,Solitary Sandpiper,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Tyrannulus elatus,Yellow-crowned Tyrannulet,forest_type_i,0.25,1.0,0.25,1.0,no,1,2
+Zenaida asiatica,White-winged Dove,forest_type_ii,0.25,1.0,0.25,1.0,no,1,1
+Leiothlypis peregrina,Tennessee Warbler,forest_type_iii,0.2424,0.7273,0.3333,0.693,no,2,2
+Vireo olivaceus,Red-eyed Vireo,forest_type_iii,0.2424,0.7273,0.3333,0.696,no,2,2
+Megaceryle torquata,Ringed Kingfisher,forest_type_iii,0.2424,0.7273,0.3333,0.71,no,2,4
+Sayornis nigricans,Black Phoebe,forest_type_iii,0.2424,0.7273,0.3333,0.732,no,2,2
+Spizaetus tyrannus,Black Hawk-Eagle,forest_type_i,0.2246,0.8983,0.25,1.0,no,4,254
+Ceratopipra mentalis,Red-capped Manakin,forest_type_i,0.2244,0.8974,0.25,1.0,no,3,12
+Cantorchilus leucotis,Buff-breasted Wren,forest_type_ii,0.2209,0.8835,0.25,1.0,no,3,16
+Buteo platypterus,Broad-winged Hawk,forest_type_i,0.2188,0.875,0.25,1.0,no,2,5
+Lophostrix cristata,Crested Owl,forest_type_ii,0.2059,0.4118,0.5,0.937,no,4,28
+Phaethornis striigularis,Stripe-throated Hermit,forest_type_i,0.2059,0.8235,0.25,1.0,no,2,11
+Coereba flaveola,Bananaquit,forest_type_iii,0.199,0.597,0.3333,0.922,no,3,14
+Botaurus exilis,Least Bittern,forest_type_i,0.1944,0.7778,0.25,1.0,no,2,3
+Cyanocorax affinis,Black-chested Jay,forest_type_i,0.1944,0.7778,0.25,1.0,no,2,3
+Electron platyrhynchum,Broad-billed Motmot,forest_type_i,0.1944,0.7778,0.25,1.0,no,2,3
+Seiurus aurocapilla,Ovenbird,forest_type_i,0.1944,0.7778,0.25,1.0,no,2,3
+Tyrannus tyrannus,Eastern Kingbird,forest_type_i,0.1944,0.7778,0.25,1.0,no,2,3
+Myiornis atricapillus,Black-capped Pygmy Tyrant,forest_type_iii,0.1905,0.5714,0.3333,1.0,no,3,3
+Polioptila bilineata,White-browed Gnatcatcher,forest_type_ii,0.1862,0.7447,0.25,1.0,no,3,8
+Astur cooperii,Cooper's Hawk,forest_type_i,0.181,0.7241,0.25,1.0,no,3,10
+Contopus cooperi,Olive-sided Flycatcher,forest_type_i,0.1667,0.6667,0.25,1.0,no,3,15
+Zenaida macroura,Mourning Dove,forest_type_i,0.1591,0.6364,0.25,1.0,no,3,4
+Vireo flavifrons,Yellow-throated Vireo,forest_type_i,0.1346,0.5385,0.25,1.0,no,3,5

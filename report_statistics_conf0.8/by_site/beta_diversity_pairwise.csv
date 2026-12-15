@@ -1,0 +1,4 @@
+forest_a,forest_b,richness_a,richness_b,shared_a,only_a_b,only_b_c,union,beta_sor,beta_sim_turnover,beta_sne_nestedness,turnover_pct,nestedness_pct
+forest_type_i,forest_type_ii,125,149,98,27,51,176,0.284672,0.216,0.068672,75.88,24.12
+forest_type_i,forest_type_iii,125,193,93,32,100,225,0.415094,0.256,0.159094,61.67,38.33
+forest_type_ii,forest_type_iii,149,193,119,30,74,223,0.304094,0.201342,0.102751,66.21,33.79

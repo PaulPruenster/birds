@@ -27,7 +27,7 @@ This folder reproduces the report's statistics on `analysis_conf0.5/new_data/`
 Rerun with:
 
 ```bash
-python3 report_statistics/analyze_report_stats.py
+python3 report_statistics_conf0.8/by_device/analyze_report_stats.py
 ```
 
 Requires `numpy` and `scipy` (plus the standard library). The script imports the
@@ -49,7 +49,7 @@ confidence filter and `EXCLUDED_SCIENTIFIC_NAMES` from
 Regenerate with:
 
 ```bash
-python3 report_statistics/make_figures.py
+python3 report_statistics_conf0.8/by_device/make_figures.py
 ```
 
 Requires `matplotlib` and `matplotlib-venn` (both undeclared in `pyproject.toml`).

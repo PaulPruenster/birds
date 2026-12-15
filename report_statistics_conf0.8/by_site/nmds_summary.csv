@@ -1,0 +1,6 @@
+metric,value
+n_sites,11
+n_devices,13
+stress_1,0.1125
+dissimilarity,Jaccard distance (1 - Jaccard index)
+dimensions,2

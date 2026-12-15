@@ -15,7 +15,7 @@ eBird Costa Rica list; that external filter is not reproducible from this
 repository and is therefore not applied (see README.md).
 
 Run from anywhere:
-    python3 report_statistics/analyze_report_stats.py
+    python3 report_statistics_conf0.8/by_device/analyze_report_stats.py
 """
 
 from __future__ import annotations

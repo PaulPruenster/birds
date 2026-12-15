@@ -1,0 +1,4 @@
+forest_type,forest_label,n_sites,n_devices,mean_species,sd_species,se_species,median_species,min_species,max_species,total_species_union
+forest_type_i,I (primary forest),4,5,67.25,17.99,8.99,66.5,46,90,125
+forest_type_ii,II (older secondary forest),4,4,89.75,11.64,5.82,93.0,73,100,149
+forest_type_iii,III (young secondary forest),3,4,100.33,53.27,30.75,87.0,55,159,193

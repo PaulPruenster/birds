@@ -1,0 +1,5 @@
+test,comparison,device_statistic,device_p,device_p_holm,site_statistic,site_p,site_p_holm
+Kruskal-Wallis,I vs II vs III,4.843,0.088789,,3.3409,0.188158,
+Dunn post-hoc,forest_type_i vs forest_type_ii,-1.9165,0.055297,0.165892,-1.8163,0.069318,0.207955
+Dunn post-hoc,forest_type_i vs forest_type_iii,-1.8207,0.068652,0.165892,-1.0222,0.30671,0.613419
+Dunn post-hoc,forest_type_ii vs forest_type_iii,0.0909,0.927565,0.927565,0.6595,0.509605,0.613419

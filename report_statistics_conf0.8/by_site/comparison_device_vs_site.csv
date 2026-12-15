@@ -1,0 +1,4 @@
+forest_type,device_n_units,site_n_units,device_n_devices,site_n_devices,device_mean_species,site_mean_species,device_sd,site_sd,device_median,site_median,device_min_max,site_min_max,device_union,site_union
+forest_type_i,5,4,5,5,57.2,67.25,26.47,17.99,64.0,66.5,19-90,46-90,125,125
+forest_type_ii,4,4,4,4,89.75,89.75,11.64,11.64,93.0,93.0,73-100,73-100,149,149
+forest_type_iii,4,3,4,4,97.5,100.33,33.52,53.27,103.0,87.0,55-129,55-159,193,193

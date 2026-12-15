@@ -1,0 +1,9 @@
+metric,value
+n_sites,3
+total_richness_S_T,241
+sum_richness_S_i,467
+beta_SOR_total,0.409922
+beta_SIM_turnover,0.28254
+beta_SNE_nestedness,0.127382
+turnover_pct_of_SOR,68.93
+nestedness_pct_of_SOR,31.07

@@ -1,4 +1,4 @@
-# Erklärung der Grafiken aus `report_statistics/figures/`
+# Erklärung der Grafiken aus `report_statistics_conf0.8/by_device/figures/`
 
 Alle fünf Grafiken basieren auf **13 Stationen**, **Confidence ≥ 0,8**, **241 Vogelarten**
 und dem Non-Bird-Ausschluss. Sie beantworten aber jeweils eine andere Frage:
@@ -142,8 +142,8 @@ werden, nicht als belegter Effekt.
 Die Grafiken kannst du jederzeit neu erzeugen mit:
 
 ```bash
-python3 report_statistics/make_figures.py
+python3 report_statistics_conf0.8/by_device/make_figures.py
 ```
 
-Die genauen Zahlen und Methoden stehen in `report_statistics/README.md`.
+Die genauen Zahlen und Methoden stehen in `report_statistics_conf0.8/by_device/README.md`.
 Erstellt am 14.12.2026.

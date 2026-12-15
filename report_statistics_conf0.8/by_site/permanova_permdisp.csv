@@ -1,0 +1,13 @@
+test,metric,value
+PERMANOVA (Jaccard),pseudo_F,1.9092
+PERMANOVA (Jaccard),R2,0.3231
+PERMANOVA (Jaccard),p_value,0.007
+PERMANOVA (Jaccard),df_effect,2
+PERMANOVA (Jaccard),df_residual,8
+PERMANOVA (Jaccard),permutations,999
+PERMDISP (Jaccard),F,3.5648
+PERMDISP (Jaccard),p_value,0.256
+PERMDISP (Jaccard),permutations,999
+PERMDISP (Jaccard),mean_distance_to_centroid_forest_type_i,0.3406
+PERMDISP (Jaccard),mean_distance_to_centroid_forest_type_ii,0.3049
+PERMDISP (Jaccard),mean_distance_to_centroid_forest_type_iii,0.3912

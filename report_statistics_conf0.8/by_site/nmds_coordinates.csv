@@ -1,0 +1,12 @@
+site_id,site_label,forest_type,forest_label,n_devices,nmds1,nmds2
+site_eldorado_iii,Hasienda Eldorado FEL-A/B (III),forest_type_iii,III (young secondary forest),2,0.1096,0.21
+site_finca_alderli_i,Finca Alderli BR01-A (I),forest_type_i,I (primary forest),1,0.031,-0.081
+site_finca_alexis_i,Finca Alexis OGF3-B (I),forest_type_i,I (primary forest),1,0.053,-0.2159
+site_finca_antonio_iii,Finca Antonio 22-A (III),forest_type_iii,III (young secondary forest),1,-0.1329,0.1133
+site_finca_mondo_ii,Finca Mondo VB03-B (II),forest_type_ii,II (older secondary forest),1,0.0048,0.0047
+site_kammwald_i,Kammwald RF2-A (I),forest_type_i,I (primary forest),1,-0.0273,-0.0527
+site_lb01_la_bolsa_iii,La Bolsa LB01-A (III),forest_type_iii,III (young secondary forest),1,-0.0812,0.0191
+site_lb02_la_bolsa_i,La Bolsa LB02 (I),forest_type_i,I (primary forest),2,-0.0481,-0.101
+site_oaf_b_ii,Hinter Station Höhe Küche OAF-B (II),forest_type_ii,II (older secondary forest),1,0.0118,0.098
+site_san_miguel_ii,San Miguel / Finca Marie BR02-B (II),forest_type_ii,II (older secondary forest),1,0.0423,-0.0309
+site_valle_mondo_ii,Valle Mondo VB03-A (II),forest_type_ii,II (older secondary forest),1,0.037,0.0365

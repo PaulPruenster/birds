@@ -1,0 +1,9 @@
+metric,species
+exclusive_forest_type_i,18
+exclusive_forest_type_ii,16
+exclusive_forest_type_iii,65
+shared_forest_type_i_and_forest_type_ii,14
+shared_forest_type_i_and_forest_type_iii,9
+shared_forest_type_ii_and_forest_type_iii,35
+shared_all_three,84
+total_species,241

@@ -1,0 +1,9 @@
+comparison,n_pairs,mean_jaccard,sd_jaccard,min,max
+within_forest,15,0.4423,0.0888,0.2738,0.5763
+between_forest,40,0.3658,0.1028,0.1326,0.573
+between_forest_type_i_vs_forest_type_ii,16,0.4035,0.0973,0.2167,0.573
+between_forest_type_i_vs_forest_type_iii,12,0.2955,0.1049,0.1326,0.4571
+between_forest_type_ii_vs_forest_type_iii,12,0.3858,0.0754,0.2541,0.5126
+within_forest_type_i,6,0.4425,0.0705,0.3204,0.5287
+within_forest_type_ii,6,0.5019,0.052,0.4417,0.5763
+within_forest_type_iii,3,0.3225,0.0619,0.2738,0.3922
