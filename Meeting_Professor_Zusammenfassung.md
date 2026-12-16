@@ -18,7 +18,7 @@
 - **PERMANOVA:** pseudo-F = 1,91, R² = 0,323, **p = 0,007** → Gemeinschaftszusammensetzung unterscheidet sich signifikant zwischen Waldtypen. PERMDISP n.s. (p = 0,256), also kein reiner Streuungseffekt.
 - **Beta-Diversität (Baselga):** Turnover dominiert (Multi-Site β_SIM = 0,283 vs. β_SNE = 0,127; 69 % Turnover / 31 % Nestedness). I–III ist am unähnlichsten (β_SOR = 0,415).
 - **Nestedness (NODF):** 66,2 vs. Nullmodell 50,4 (z = 24,35, p = 0,002) → zusätzlich klare geschachtelte Struktur.
-- **Indikatorarten (IndVal):** 13 signifikante Arten. Typ III z. B. *Ortalis cinereiceps* (IndVal 1,00), *Leptotila verreauxi* (0,98), *Crypturellus soui* (0,94); Typ I *Automolus virgatus* (0,95), *Tunchiornis ochraceiceps* (0,92); Typ II *Oncostoma cinereigulare* (0,94), *Momotus lessonii* (0,81), *Thamnophilus bridgesi* (0,77).
+- **Indikatorarten (IndVal):** 13 signifikante Arten. Typ III z. B. Grey-headed Chachalaca (*Ortalis cinereiceps*, IndVal 1,00), White-tipped Dove (*Leptotila verreauxi*, 0,98), Little Tinamou (*Crypturellus soui*, 0,94); Typ I Western Woodhaunter (*Automolus virgatus*, 0,95), Ochre-crowned Greenlet (*Tunchiornis ochraceiceps*, 0,92); Typ II Northern Bentbill (*Oncostoma cinereigulare*, 0,94), Lesson's Motmot (*Momotus lessonii*, 0,81), Black-hooded Antshrike (*Thamnophilus bridgesi*, 0,77).
 - **SIMPER:** Häufige Arten wie *Poliocrania exsul* und *Ramphastos ambiguus* tragen stark zu Unterschieden bei — deskriptiv, aber durch Detektionshäufigkeit beeinflusst.
 - **Dominanz/Evenness:** Typ III gleichmäßiger (Shannon 3,04, Evenness 0,58, Top-5-Anteil 53,8 %), Typ I/II dominanter (Top-5 74,2 % / 70,8 %).
 - **Artenakkumulation:** Kurven steigen noch an → Sampling nicht gesättigt; mehr Standorte würden vermutlich weitere Arten liefern.
